@@ -166,9 +166,12 @@ footer p { margin: 0 0 4px; }
 .spot .state { font-size: 15.5px; color: var(--nc-crimson); margin-bottom: 6px; }
 .spot p { font-size: 17.5px; margin-bottom: 4px; }
 @media (max-width: 1180px) { .terr { grid-template-columns: minmax(0, 1fr); } .terr > header { position: static; } }
-/* crônica do condado: seis capítulos corridos em colunas de jornal */
-.chronicle { columns: 380px; column-gap: var(--nc-gap); column-rule: var(--nc-rule); margin-top: 24px; }
-.chronicle article { margin-bottom: 22px; padding-bottom: 8px; border-bottom: 3px double var(--coe-border-ink); }
-.chronicle .kicker { font-size: 16px; color: var(--nc-crimson); break-after: avoid; }
-.chronicle h3 { font-family: var(--coe-font-display); font-size: 25px; line-height: 1.12; margin: 2px 0 10px; text-wrap: balance; break-after: avoid; }
-.chronicle p { text-align: justify; hyphens: auto; font-size: 18px; orphans: 3; widows: 3; }
+/* crônica do condado: capítulos na largura de leitura, compostos como a matéria da primeira página */
+.chronicle { max-width: 1040px; margin: 28px auto 0; }
+.chronicle article { padding: 26px 0 18px; border-top: 3px double var(--nc-ink); }
+.chronicle .kicker { font-size: 17px; color: var(--nc-crimson); }
+.chronicle h3 { font-family: var(--coe-font-display); font-size: clamp(28px, 3vw, 46px); line-height: 1.05; margin: 2px 0 10px; text-wrap: balance; }
+.chronicle .lede { font-size: 22px; font-style: italic; color: var(--coe-ink-secondary); padding-bottom: 12px; border-bottom: var(--nc-rule); text-wrap: balance; }
+.chronicle .text { columns: 2 340px; column-gap: 40px; column-rule: var(--nc-rule); margin-top: 14px; text-align: justify; hyphens: auto; }
+.chronicle .text p { orphans: 3; widows: 3; }
+.chronicle .text p:first-child::first-letter { font-family: var(--coe-font-display); font-size: 62px; float: left; line-height: .85; padding: 5px 9px 0 0; color: var(--nc-crimson); }
