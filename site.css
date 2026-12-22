@@ -1,0 +1,92 @@
+/* Site do Coe RedM: a "Gazeta do Condado" sobre uma mesa de madeira. Usa o kit do NUI (kit/components.css, cópia de
+   framework/coe_ui/html) e aqui só desfaz o que é de tela de jogo (altura fixa, larguras fixas) e dispõe as folhas. */
+@import url('kit/components.css');
+
+html, body { height: auto; overflow: visible; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { user-select: text; cursor: auto; line-height: 1.45; font-size: 19px;
+	background: var(--coe-woodgrain), linear-gradient(180deg, #2c1c12, #1b110a); background-attachment: fixed; color: var(--coe-ink-primary); }
+a { color: var(--coe-ink-red); } a:hover { color: var(--coe-ink-primary); }
+p { margin: 0 0 12px; } h1, h2, h3 { margin: 0; font-weight: 400; }
+code { font-family: var(--coe-font-wire); font-size: .86em; background: rgba(35,26,18,.10); padding: 0 4px; }
+.wrap { width: min(1120px, 94vw); margin: 0 auto; }
+
+/* letreiro */
+.sign { position: sticky; top: 0; z-index: 10; }
+.sign .wrap { display: flex; align-items: center; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; padding: 9px 0; }
+.sign .brand { font-family: var(--coe-font-display); font-size: 21px; letter-spacing: .06em; color: var(--coe-accent-gold); text-decoration: none; }
+.sign nav { display: flex; flex-wrap: wrap; gap: 2px 18px; align-items: center; }
+.sign nav a { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; font-size: 17px; color: #ead9b5; text-decoration: none; }
+.sign nav a:hover { color: var(--coe-accent-gold); }
+.sign nav a.lang { box-shadow: inset 0 0 0 1px rgba(201,168,119,.8); padding: 1px 10px; }
+
+/* folhas */
+.sheet { margin: 34px auto; padding: clamp(20px, 4vw, 44px) clamp(18px, 4.5vw, 54px); position: relative; }
+.sheet > h2 { font-family: var(--coe-font-display); font-size: clamp(26px, 4vw, 38px); line-height: 1.05; text-align: center; }
+.sheet > .kicker { text-align: center; font-size: 17px; color: var(--coe-ink-secondary); margin-bottom: 2px; }
+.sheet > .lead { text-align: center; font-style: italic; color: var(--coe-ink-secondary); max-width: 760px; margin: 6px auto 0; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px 34px; margin-top: 18px; }
+.cols.three { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+/* primeira página */
+.front { text-align: center; }
+.front .mast { font-family: var(--coe-font-display); font-size: clamp(40px, 9vw, 96px); line-height: .95; letter-spacing: .02em; }
+.front .dateline { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 17px; }
+.front h1 { font-family: var(--coe-font-display); font-size: clamp(24px, 4.4vw, 44px); line-height: 1.08; margin: 14px auto 8px; max-width: 880px; }
+.front .lede { max-width: 780px; margin: 0 auto 18px; font-size: 21px; }
+.front .cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.front .coe-btn { text-decoration: none; display: inline-block; }
+.front .coe-stamp { position: absolute; right: clamp(8px, 4vw, 60px); bottom: 26px; font-size: 16px; }
+.front .text { column-count: 3; column-gap: 34px; column-rule: 1px solid rgba(35,26,18,.45); text-align: justify; margin-top: 18px; hyphens: auto; }
+.front .text p:first-child::first-letter { font-family: var(--coe-font-display); font-size: 58px; float: left; line-height: .85; padding: 4px 8px 0 0; }
+@media (max-width: 900px) { .front .text { column-count: 2; } } @media (max-width: 600px) { .front .text { column-count: 1; } .front .coe-stamp { position: static; margin-top: 14px; } }
+
+/* cartazes das cidades */
+.towns { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px; margin-top: 22px; }
+.town { width: auto; padding: 26px 22px 22px; }
+.town .coe-poster__frame { height: 100%; padding: 14px 16px; text-align: left; }
+.town h3 { font-family: var(--coe-font-display); font-size: 34px; text-align: center; line-height: 1; }
+.town .state { text-align: center; font-size: 16px; color: var(--coe-ink-secondary); }
+.town .head { text-align: center; font-style: italic; margin: 6px 0 8px; }
+.town dl { margin: 8px 0 0; } .town dt { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; font-size: 16px; color: var(--coe-ink-red); margin-top: 6px; }
+.town dd { margin: 0; font-size: 17.5px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; justify-content: center; }
+.tags span { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .08em; font-size: 15px; padding: 0 8px; box-shadow: inset 0 0 0 1px var(--coe-border-ink); }
+.tags span.no { opacity: .45; text-decoration: line-through; }
+
+/* livro: a vida no território */
+.book { padding-left: clamp(18px, 7vw, 92px); }
+.entry { break-inside: avoid; }
+.entry h3 { font-family: var(--coe-font-display); font-size: 23px; line-height: 1.1; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 3px double var(--coe-border-ink); padding-bottom: 3px; margin-bottom: 6px; }
+.entry ul { margin: 0; padding-left: 20px; } .entry li { margin: 3px 0; font-size: 17.5px; }
+.entry .res { font-family: var(--coe-font-wire); font-size: 13.5px; color: var(--coe-ink-secondary); margin-top: 6px; }
+.mark { font-family: var(--coe-font-display); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px 0; border: 2px solid currentColor; white-space: nowrap; transform: rotate(-3deg); display: inline-block; mix-blend-mode: multiply; opacity: .85; }
+.mark.ok { color: var(--coe-state-honor); } .mark.bench { color: var(--coe-ink-blue); } .mark.wip { color: var(--coe-state-caution); } .mark.plan { color: var(--coe-ink-muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: center; margin-top: 14px; font-size: 16.5px; }
+
+/* ofícios: cartaz de "precisa-se" */
+.trades { width: auto; max-width: 900px; margin: 34px auto; }
+.trades .coe-poster__big { font-size: clamp(40px, 8vw, 72px); }
+.trades .coe-poster__row { align-items: flex-start; gap: 14px; flex-wrap: wrap; }
+.trades .coe-poster__row > .n { flex: 0 0 230px; font-size: 22px; }
+.trades .coe-poster__row > p { flex: 1 1 320px; margin: 0; font-size: 17.5px; text-align: left; }
+.trades h3 { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .14em; font-size: 19px; margin-top: 18px; color: var(--coe-ink-red); text-align: left; }
+
+/* tabelas e quadro de horários */
+.coe-table { font-size: 17.5px; } .coe-table td { height: auto; padding: 5px 8px; vertical-align: top; } .coe-table tbody tr:hover td { background: none; cursor: auto; }
+.scroll-x { overflow-x: auto; margin-top: 16px; }
+.telegram { width: auto; max-width: 640px; margin: 22px auto 0; }
+
+/* oficina (para quem constrói) */
+.shop { color: #e6d6b4; }
+.shop h2 { color: var(--coe-accent-gold); } .shop .lead, .shop .kicker { color: #c9b891; }
+.shop a { color: var(--coe-accent-gold); } .shop code { background: rgba(255,255,255,.08); }
+.shop h3 { font-family: var(--coe-font-display); font-size: 21px; color: var(--coe-accent-gold); margin-bottom: 4px; }
+.shop .coe-table th { border-bottom-color: rgba(201,168,119,.7); } .shop .coe-table td { border-bottom-color: rgba(201,168,119,.25); }
+.layer { display: grid; grid-template-columns: 54px 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid rgba(201,168,119,.25); }
+.layer b { font-family: var(--coe-font-display); font-weight: 400; font-size: 24px; color: var(--coe-accent-gold); }
+pre { margin: 16px 0 0; padding: 14px 18px; overflow: auto; font-family: var(--coe-font-wire); font-size: 15px; line-height: 1.5; background: rgba(0,0,0,.45); box-shadow: inset 0 0 0 1px rgba(163,122,44,.55); }
+.figures { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 18px; }
+
+footer { color: #c9b891; text-align: center; font-size: 16px; padding: 10px 0 44px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

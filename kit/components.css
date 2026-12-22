@@ -1,0 +1,203 @@
+/* coe_ui — Padrão de NUI "1899": cada tela é um OBJETO de época, nunca uma página de site.
+   Regras: sem cantos arredondados, sem cartões, sem sombras suaves de aplicativo; papel, couro, madeira, tinta. Ver docs/NUI_STYLE.md */
+@import url('tokens.css');
+@import url('textures.css');
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+body { font-family: var(--coe-font-body); font-size: 19px; line-height: 1.3; color: var(--coe-ink-primary); user-select: none; cursor: default; }
+::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-thumb { background: rgba(74,56,40,.55); } ::-webkit-scrollbar-track { background: rgba(74,56,40,.12); }
+
+/* ------------------------------------------------------------------ cena */
+.coe-scene { position: absolute; inset: 0; display: none; }
+.coe-scene.on { display: block; }
+.coe-scene--dim { background: radial-gradient(ellipse at center, rgba(10,7,4,.35), rgba(10,7,4,.88)); }
+.coe-center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+
+/* ------------------------------------------------------------------ tipografia */
+.coe-title { font-family: var(--coe-font-display); font-weight: 400; font-size: 34px; line-height: 1.05; margin: 0; letter-spacing: .02em; color: var(--coe-ink-primary); }
+.coe-title--xl { font-size: 58px; } .coe-title--sm { font-size: 24px; }
+.coe-caps { font-family: var(--coe-font-caps); letter-spacing: .12em; text-transform: lowercase; font-variant: small-caps; }
+.coe-sub { font-style: italic; color: var(--coe-ink-secondary); margin: 2px 0 0; }
+.coe-hand { font-family: var(--coe-font-hand); color: var(--coe-ink-blue); font-size: 24px; line-height: 1.1; }
+.coe-wire { font-family: var(--coe-font-wire); letter-spacing: .04em; white-space: nowrap; }
+.coe-muted { color: var(--coe-ink-muted); }
+.coe-red { color: var(--coe-ink-red); }
+/* fios e ornamentos tipográficos */
+.coe-rule { border: 0; height: 7px; margin: 10px 0; background: linear-gradient(var(--coe-border-ink), var(--coe-border-ink)) top/100% 3px no-repeat, linear-gradient(var(--coe-border-ink), var(--coe-border-ink)) bottom/100% 1px no-repeat; }
+.coe-rule--thin { height: 1px; background: var(--coe-border-ink); opacity: .6; }
+.coe-orn { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-family: var(--coe-font-display); font-size: 15px; color: var(--coe-ink-secondary); }
+.coe-orn::before, .coe-orn::after { content: ''; flex: 1; height: 5px; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; }
+
+/* ------------------------------------------------------------------ botões: etiquetas impressas e carimbos */
+.coe-btn { font-family: var(--coe-font-caps); font-size: 18px; letter-spacing: .12em; font-variant: small-caps; text-transform: lowercase; cursor: pointer; white-space: nowrap;
+	color: var(--coe-ink-primary); background: transparent; border: 0; padding: 7px 18px 6px; position: relative;
+	box-shadow: inset 0 0 0 2px var(--coe-border-ink), inset 0 0 0 4px transparent, inset 0 0 0 5px var(--coe-border-ink); }
+.coe-btn:hover, .coe-btn:focus-visible { background: rgba(35,26,18,.10); outline: 0; }
+.coe-btn:active { transform: translateY(1px); }
+.coe-btn[disabled] { opacity: .4; cursor: default; }
+.coe-btn--ink { background: var(--coe-ink-primary); color: var(--coe-bg-parchment); box-shadow: inset 0 0 0 2px var(--coe-ink-primary), inset 0 0 0 3px var(--coe-bg-parchment); }
+.coe-btn--ink:hover, .coe-btn--ink:focus-visible { background: #3a2b1d; }
+.coe-btn--red, .coe-btn.danger { color: var(--coe-ink-red); box-shadow: inset 0 0 0 2px var(--coe-ink-red), inset 0 0 0 4px transparent, inset 0 0 0 5px var(--coe-ink-red); }
+.coe-btn--plain { box-shadow: none; text-decoration: underline; text-underline-offset: 4px; padding: 4px 6px; }
+.coe-btn--on-dark { color: #ead9b5; box-shadow: inset 0 0 0 1px rgba(201,168,119,.8); }
+.coe-btn--on-dark:hover, .coe-btn--on-dark.on { background: rgba(201,168,119,.18); }
+/* selo de cera: a confirmação principal de um documento */
+.coe-seal { width: 92px; height: 92px; border: 0; cursor: pointer; border-radius: 50%; color: #f3d9c9; font-family: var(--coe-font-caps); font-variant: small-caps; font-size: 15px; letter-spacing: .08em; line-height: 1;
+	background: radial-gradient(circle at 34% 30%, #c2463a, #8b1e16 48%, #5a100b 80%);
+	box-shadow: inset 0 0 0 6px rgba(90,16,11,.55), inset 0 0 0 8px rgba(243,217,201,.25), inset 3px 4px 6px rgba(255,190,170,.35), 2px 5px 8px rgba(0,0,0,.5);
+	clip-path: polygon(50% 0, 62% 3%, 73% 1%, 82% 8%, 93% 12%, 95% 24%, 100% 35%, 97% 47%, 100% 60%, 93% 70%, 92% 82%, 81% 87%, 73% 96%, 61% 95%, 50% 100%, 38% 96%, 27% 98%, 19% 90%, 8% 86%, 6% 74%, 0 64%, 3% 51%, 0 39%, 7% 29%, 8% 17%, 19% 12%, 28% 3%, 40% 4%); }
+.coe-seal:hover, .coe-seal:focus-visible { filter: brightness(1.15); outline: 0; }
+.coe-seal[disabled] { filter: grayscale(.8) brightness(.8); cursor: default; }
+/* carimbo de tinta (estado: PAGO, ARQUIVADO, PROCURADO) */
+.coe-stamp { display: inline-block; font-family: var(--coe-font-display); font-size: 22px; letter-spacing: .1em; text-transform: uppercase; color: var(--coe-ink-red); padding: 4px 14px 2px;
+	border: 3px double var(--coe-ink-red); transform: rotate(-7deg); opacity: .82; mix-blend-mode: multiply; }
+.coe-stamp--blue { color: var(--coe-ink-blue); border-color: var(--coe-ink-blue); } .coe-stamp--green { color: var(--coe-state-honor); border-color: var(--coe-state-honor); }
+.coe-stamp--round { border-radius: 50%; width: 110px; height: 110px; display: inline-flex; align-items: center; justify-content: center; text-align: center; font-size: 15px; line-height: 1.1; padding: 10px; }
+
+/* ------------------------------------------------------------------ campos: linha de formulário preenchida a tinta */
+.coe-field { display: flex; align-items: baseline; gap: 10px; margin: 12px 0; }
+.coe-field > span { font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .08em; white-space: nowrap; color: var(--coe-ink-secondary); }
+.coe-input, .coe-select { flex: 1; min-width: 0; font-family: var(--coe-font-hand); font-size: 23px; color: var(--coe-ink-blue); background: transparent; border: 0; border-bottom: 1px dotted var(--coe-border-ink); padding: 0 4px; outline: 0; }
+.coe-input:focus, .coe-select:focus { border-bottom: 2px solid var(--coe-ink-blue); }
+.coe-input::placeholder { color: rgba(39,54,79,.35); }
+.coe-input--short { flex: 0 0 58px; text-align: center; padding: 0; }
+.coe-input--year { flex: 0 0 96px; text-align: center; padding: 0; }
+.coe-select { appearance: none; cursor: pointer; } .coe-select option { font-family: Georgia, serif; font-size: 16px; color: #231a12; background: #efe2c4; }
+.coe-sep { color: var(--coe-ink-muted); }
+.coe-error { color: var(--coe-ink-red); font-style: italic; min-height: 26px; }
+/* opções impressas: marca-se com um X a tinta */
+.coe-choice { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; margin-right: 18px; }
+.coe-choice input { appearance: none; width: 20px; height: 20px; margin: 0; border: 2px solid var(--coe-border-ink); cursor: pointer; position: relative; }
+.coe-choice input:checked::after { content: '✗'; position: absolute; inset: -9px 0 0 1px; font-size: 26px; color: var(--coe-ink-blue); font-family: var(--coe-font-hand); }
+
+/* ------------------------------------------------------------------ seletor ◀ valor ▶ e régua */
+.coe-step { display: flex; align-items: center; gap: 6px; margin: 9px 0; }
+.coe-step > span { flex: 1; font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .06em; }
+.coe-step > b { min-width: 150px; text-align: center; font-weight: 400; font-style: italic; border-bottom: 1px dotted var(--coe-border-ink); }
+.coe-step > button { font-family: var(--coe-font-display); font-size: 17px; width: 34px; height: 30px; cursor: pointer; border: 0; background: transparent; color: var(--coe-ink-primary); }
+.coe-step > button:hover, .coe-step > button:focus-visible { background: var(--coe-ink-primary); color: var(--coe-bg-parchment); outline: 0; }
+.coe-step > button[disabled] { opacity: .25; cursor: default; background: transparent; color: var(--coe-ink-primary); }
+.coe-range { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; background:
+	repeating-linear-gradient(90deg, var(--coe-border-ink) 0 1px, transparent 1px 10%) center/100% 10px no-repeat,
+	linear-gradient(var(--coe-border-ink), var(--coe-border-ink)) center/100% 2px no-repeat; cursor: pointer; margin: 0; }
+.coe-range::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 24px; background: linear-gradient(90deg, #6f531c, #d2ab54 45%, #7a5b20); border: 1px solid #2a1c08; box-shadow: 1px 2px 3px rgba(0,0,0,.5); }
+/* variação sobre fundo escuro (painéis de ferro/couro) */
+.coe-step--dark { margin: 3px 0; color: #ead9b5; }
+.coe-step--dark > span { font-size: 16px; color: var(--coe-stitch); flex: 0 0 78px; }
+.coe-step--dark > b { flex: 1; min-width: 0; font-size: 17px; border-bottom-color: rgba(201,168,119,.45); }
+.coe-step--dark > button { color: #ead9b5; width: 28px; height: 26px; font-size: 14px; }
+.coe-step--dark > button:hover, .coe-step--dark > button:focus-visible { background: rgba(201,168,119,.25); color: #fff3d6; }
+/* linha compacta de lista (muitas peças num passo); a ativa ganha um fio à esquerda */
+.coe-step--row { margin: 2px 0; padding: 1px 0 1px 8px; border-left: 3px solid transparent; }
+.coe-step--row.on { border-left-color: var(--coe-ink-red); background: rgba(35,26,18,.06); }
+.coe-step--row > b { min-width: 112px; }
+.coe-step--sub { margin: 0 0 4px 22px; font-size: 17px; }
+.coe-step--sub > span { color: var(--coe-ink-muted); }
+/* painel de instrumentos da cena (câmera, luz, clima, cenário) */
+.coe-panel { padding: 8px 12px 10px; width: 290px; }
+.coe-panel__head { display: flex; justify-content: space-between; align-items: center; font-family: var(--coe-font-display); font-size: 17px; color: #ead9b5; border-bottom: 1px solid rgba(201,168,119,.4); padding-bottom: 3px; margin-bottom: 5px; cursor: pointer; }
+.coe-panel.closed > :not(.coe-panel__head) { display: none; }
+.coe-panel.closed .coe-panel__head { border: 0; margin: 0; padding: 0; }
+/* amostras de cor (tons de pele, tinturas) */
+.coe-swatches { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.coe-swatch { width: 30px; height: 30px; border: 1px solid var(--coe-border-ink); cursor: pointer; padding: 0; box-shadow: inset 0 0 0 2px rgba(239,226,196,.7); }
+.coe-swatch.on { box-shadow: inset 0 0 0 2px var(--coe-bg-parchment), 0 0 0 2px var(--coe-ink-red); }
+
+/* ------------------------------------------------------------------ listas de livro-caixa: nome ....... valor */
+.coe-leader { display: flex; align-items: baseline; gap: 6px; margin: 4px 0; }
+.coe-leader > i { flex: 1; border-bottom: 2px dotted rgba(35,26,18,.55); transform: translateY(-4px); }
+.coe-leader > b { font-family: var(--coe-font-wire); font-weight: 400; white-space: nowrap; }
+.coe-table { width: 100%; border-collapse: collapse; }
+.coe-table th { font-family: var(--coe-font-caps); font-variant: small-caps; font-weight: 400; letter-spacing: .08em; text-align: left; border-bottom: 3px double var(--coe-border-ink); padding: 2px 8px; }
+.coe-table td { padding: 0 8px; height: 32px; border-bottom: 1px solid rgba(39,54,79,.28); }
+.coe-table td.n, .coe-table th.n { text-align: right; font-family: var(--coe-font-wire); white-space: nowrap; }
+.coe-table th.n { font-family: var(--coe-font-caps); }
+.coe-table tr.sel td { background: rgba(139,30,22,.10); }
+.coe-table tbody tr:hover td { background: rgba(35,26,18,.07); cursor: pointer; }
+
+/* ------------------------------------------------------------------ CADERNO (journal): capa de couro, páginas, marcadores */
+.coe-journal { width: 470px; padding: 16px 16px 16px 26px; display: flex; margin-right: 160px; /* espaço dos marcadores */ }
+.coe-journal--wide { width: 980px; }
+.coe-journal__page { flex: 1; min-width: 0; padding: 22px 26px 18px; display: flex; flex-direction: column; position: relative; z-index: 1; }
+.coe-journal__page + .coe-journal__page { box-shadow: inset 24px 0 26px -18px rgba(60,38,14,.6), inset 0 0 60px rgba(92,62,26,.30); }
+.coe-journal__body { flex: 1; overflow-y: auto; overflow-x: hidden; padding-right: 6px; }
+.coe-journal__foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0 16px; }
+.coe-journal__foot .coe-btn { padding-left: 12px; padding-right: 12px; }
+.coe-journal__folio { position: absolute; bottom: 6px; left: 0; right: 0; text-align: center; font-size: 14px; font-style: italic; color: var(--coe-ink-muted); pointer-events: none; }
+/* marcadores de página (abas) saindo pela lateral */
+.coe-marks { position: absolute; left: 100%; top: 34px; display: flex; flex-direction: column; gap: 5px; z-index: 0; margin-left: -8px; }
+.coe-mark { font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .08em; font-size: 16px; text-align: left; border: 0; cursor: pointer; color: #ead9b5; padding: 5px 16px 4px 18px; min-width: 132px;
+	background: linear-gradient(90deg, #4a120d, #7d1c15 30%, #6a1711); box-shadow: 2px 3px 5px rgba(0,0,0,.5); clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%); transition: transform .12s; }
+.coe-mark:nth-child(3n+2) { background: linear-gradient(90deg, #1c2a1c, #2e4a30 30%, #253d27); } .coe-mark:nth-child(3n) { background: linear-gradient(90deg, #1b2434, #2c3d59 30%, #24334b); }
+.coe-mark:hover, .coe-mark:focus-visible { transform: translateX(6px); outline: 0; } .coe-mark.on { transform: translateX(16px); color: #fff3d6; }
+.coe-sec { display: none; } .coe-sec.on { display: block; }
+
+/* ------------------------------------------------------------------ LIVRO-CAIXA (ledger) */
+.coe-ledger { width: 860px; padding: 16px; }
+.coe-ledger__page { padding: 20px 26px 20px 78px; min-height: 420px; }
+.coe-ledger__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+
+/* ------------------------------------------------------------------ CARTAZ (poster): tipos de madeira, pregos */
+.coe-poster { width: 680px; padding: 34px 38px 30px; text-align: center; position: relative; }
+.coe-poster::before, .coe-poster::after { content: ''; position: absolute; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #8a8378, #2b2620 70%); box-shadow: 1px 2px 2px rgba(0,0,0,.6); }
+.coe-poster::before { left: 14px; } .coe-poster::after { right: 14px; }
+.coe-poster__frame { border: 3px solid var(--coe-border-ink); outline: 1px solid var(--coe-border-ink); outline-offset: 4px; padding: 18px 20px; }
+.coe-poster__big { font-family: var(--coe-font-display); font-size: 64px; line-height: .95; letter-spacing: .03em; margin: 4px 0; }
+.coe-poster__list { text-align: left; margin-top: 12px; }
+.coe-poster__row { display: flex; align-items: center; gap: 10px; padding: 8px 2px; border-bottom: 1px solid rgba(35,26,18,.45); }
+.coe-poster__row > .n { flex: 1; font-family: var(--coe-font-display); font-size: 21px; line-height: 1.1; text-align: left; overflow-wrap: anywhere; }
+
+/* ------------------------------------------------------------------ TELEGRAMA (notificações) */
+.coe-telegram { width: 380px; padding: 10px 14px 12px; position: relative; }
+.coe-telegram__head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--coe-border-ink); padding-bottom: 3px; margin-bottom: 8px; font-family: var(--coe-font-display); font-size: 15px; letter-spacing: .08em; }
+.coe-telegram__head small { font-family: var(--coe-font-wire); font-size: 12px; }
+.coe-telegram__strip { display: inline; font-family: var(--coe-font-wire); font-size: 16px; line-height: 1.75; text-transform: uppercase; background: rgba(255,250,225,.75); box-shadow: 0 1px 1px rgba(0,0,0,.3); padding: 2px 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.coe-telegram--bad .coe-telegram__head { color: var(--coe-ink-red); border-color: var(--coe-ink-red); }
+.coe-wirestack { position: absolute; top: 28px; right: 28px; display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+
+/* ------------------------------------------------------------------ DOCUMENTO (cheque, recibo, licença) */
+.coe-document { width: 620px; padding: 22px 28px; position: relative; }
+.coe-document__border { border: 2px solid var(--coe-ink-secondary); padding: 16px 20px; background: repeating-linear-gradient(45deg, rgba(74,56,40,.07) 0 2px, transparent 2px 7px), repeating-linear-gradient(-45deg, rgba(74,56,40,.07) 0 2px, transparent 2px 7px); }
+.coe-document__amount { font-family: var(--coe-font-wire); font-size: 24px; border: 2px solid var(--coe-border-ink); padding: 2px 12px; background: rgba(239,226,196,.8); }
+.coe-sign { display: inline-block; min-width: 230px; border-bottom: 1px solid var(--coe-border-ink); text-align: center; font-family: var(--coe-font-hand); font-size: 30px; line-height: 1; color: var(--coe-ink-blue); padding: 0 12px; }
+.coe-sign + small { display: block; text-align: center; font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .08em; font-size: 14px; color: var(--coe-ink-muted); }
+
+/* ------------------------------------------------------------------ CATÁLOGO (lojas): duas colunas, preços, gravuras */
+.coe-catalog { width: 860px; padding: 26px 30px; }
+.coe-catalog__grid { column-count: 2; column-gap: 34px; column-rule: 1px solid var(--coe-border-ink); }
+.coe-catalog__item { break-inside: avoid; display: grid; grid-template-columns: 64px 1fr auto; gap: 4px 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(35,26,18,.35); cursor: pointer; }
+.coe-catalog__item:hover { background: rgba(35,26,18,.07); }
+.coe-catalog__item > .fig { grid-row: span 2; width: 64px; height: 64px; border: 1px solid var(--coe-border-ink); background: repeating-linear-gradient(135deg, rgba(35,26,18,.16) 0 1px, transparent 1px 4px); display: flex; align-items: center; justify-content: center; font-family: var(--coe-font-display); font-size: 26px; color: var(--coe-ink-secondary); }
+.coe-catalog__item > .n { font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .05em; font-size: 20px; }
+.coe-catalog__item > .p { font-family: var(--coe-font-display); font-size: 20px; }
+.coe-catalog__item > .d { grid-column: 2 / 4; font-style: italic; font-size: 16px; color: var(--coe-ink-secondary); line-height: 1.15; }
+
+/* ------------------------------------------------------------------ BOLSA / ALFORJE (inventário) */
+.coe-satchel { width: 520px; padding: 22px 22px 18px; }
+.coe-satchel__head { display: flex; justify-content: space-between; align-items: baseline; padding: 0 6px 8px; font-family: var(--coe-font-display); font-size: 21px; color: #ead9b5; }
+.coe-satchel__head small { font-family: var(--coe-font-wire); font-size: 15px; color: var(--coe-stitch); }
+.coe-satchel__grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding: 10px; background: rgba(0,0,0,.35); box-shadow: inset 0 3px 10px rgba(0,0,0,.8), inset 0 0 0 1px rgba(0,0,0,.6); }
+.coe-slot { aspect-ratio: 1; position: relative; background: radial-gradient(ellipse at center, rgba(90,58,34,.55), rgba(20,12,6,.75)); box-shadow: inset 0 0 0 1px rgba(201,168,119,.28), inset 0 2px 6px rgba(0,0,0,.7); display: flex; align-items: center; justify-content: center; font-family: var(--coe-font-display); font-size: 22px; color: #d9c49a; cursor: pointer; }
+.coe-slot:hover, .coe-slot.on { box-shadow: inset 0 0 0 2px var(--coe-accent-gold), inset 0 2px 6px rgba(0,0,0,.7); }
+.coe-slot > small { position: absolute; right: 4px; bottom: 1px; font-family: var(--coe-font-wire); font-size: 13px; color: #f1e2bd; }
+.coe-slot--empty { cursor: default; opacity: .7; }
+/* etiqueta de papel amarrada (detalhe do item, peso) */
+.coe-tag { display: inline-block; padding: 6px 14px 6px 26px; position: relative; font-size: 17px; clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%); }
+.coe-tag::before { content: ''; position: absolute; left: 13px; top: 50%; width: 7px; height: 7px; margin-top: -4px; border-radius: 50%; background: #2a1c10; }
+
+/* ------------------------------------------------------------------ PLACA (HUD mínimo) e tecla */
+.coe-plaque { display: inline-flex; align-items: center; gap: 10px; padding: 5px 14px; font-family: var(--coe-font-caps); font-variant: small-caps; letter-spacing: .08em; font-size: 17px; }
+.coe-plaque b { font-family: var(--coe-font-wire); font-weight: 400; color: var(--coe-accent-gold); }
+.coe-key { display: inline-block; min-width: 26px; text-align: center; padding: 0 6px; font-family: var(--coe-font-wire); font-size: 15px; color: #14100c; background: linear-gradient(#e9d9b6, #c8b382); border: 1px solid #14100c; box-shadow: 0 2px 0 #14100c; }
+/* barra de ferramentas sobre a cena (câmeras do criador) */
+.coe-toolbar { display: inline-flex; gap: 4px; padding: 6px 8px; }
+.coe-hint { color: #ead9b5; text-shadow: 0 1px 3px #000, 0 0 8px #000; font-style: italic; font-size: 17px; }
+
+/* ------------------------------------------------------------------ compatibilidade com as classes antigas (0.1) */
+.rdr-paper-panel { background: var(--coe-bg-parchment); border: 2px solid var(--coe-border-ink); }
+.rdr-hud-plate { background: rgba(18,14,11,.92); border: 1px solid rgba(201,154,58,.45); color: var(--coe-bg-canvas); }
+.rdr-btn { font-family: var(--coe-font-caps); letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+.rdr-btn-primary { background: var(--coe-accent-crimson); color: var(--coe-bg-parchment); border: 2px solid #2a120f; }
+.rdr-btn-secondary { background: var(--coe-bg-ledger); color: var(--coe-ink-primary); border: 2px solid var(--coe-border-ink); }
+.rdr-satchel-slot { background: rgba(18,14,11,.85); border: 1px solid rgba(196,178,150,.35); }
+.rdr-keycap { background: var(--coe-bg-canvas); color: var(--coe-hud-dark); border: 1px solid var(--coe-hud-dark); box-shadow: 0 2px 0 var(--coe-hud-dark); }
