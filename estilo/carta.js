@@ -59,6 +59,11 @@
 			l.anuncio ? el('p', 'gz-miudo', l.anuncio) : null,
 			bloco('Serviços abertos', servicos, 'Nenhum, por ora: leve o que for precisar.'),
 		]
+		if (l.caca) {
+			const a = el('a', '', 'caça e acampamento')
+			a.href = 'caca-e-acampamento.html'
+			partes.push(el('p', 'gz-miudo', 'Terra de caça, em breve: ver ', a, '.'))
+		}
 		if (l.predios.length) partes.push(el('p', 'gz-miudo', 'De pé, ainda sem quem atenda: ' + l.predios.join(', ') + '.'))
 		partes.push(bloco('Vidas ligadas ao lugar', vidas, 'Nenhuma anunciada por ora.'))
 		if (vida) partes.push(botao('Voltar à ficha: ' + D.carreiras[vida].nome, () => { lugar = ''; aplicar() }))

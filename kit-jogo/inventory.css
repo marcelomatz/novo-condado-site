@@ -88,8 +88,8 @@ select.coe-qty { width: 220px; text-align: left; }
 
 .coe-cell > .coe-quality { position: absolute; left: -4px; bottom: 19px; z-index: 2; display: grid; place-items: center; width: 22px; height: 22px; pointer-events: none; }
 .coe-quality > .coe-icon { width: 17px; height: 17px; }
-.coe-quality--3 { color: #f3e6c4; background: var(--coe-hud-ink-warn); box-shadow: 0 0 0 1px var(--coe-hud-paper); border-radius: 50%; }
-.coe-quality--1 { color: var(--coe-hud-ink-warn); background: var(--coe-hud-paper); box-shadow: 0 0 0 1px var(--coe-hud-ink-warn); }
+.coe-quality--fine, .coe-quality--excellent { color: #f3e6c4; background: var(--coe-hud-ink-warn); box-shadow: 0 0 0 1px var(--coe-hud-paper); border-radius: 50%; }
+.coe-quality--bad { color: var(--coe-hud-ink-warn); background: var(--coe-hud-paper); box-shadow: 0 0 0 1px var(--coe-hud-ink-warn); }
 
 .coe-cell--tag > .coe-icon { width: 57%; height: 57%; left: 47%; top: 41%; }
 .coe-cell > .coe-time { position: absolute; right: -3px; bottom: 19px; z-index: 2; padding: 0 3px; font-family: var(--coe-font-wire); font-size: 13px; line-height: 16px; color: var(--coe-hud-ink-warn);
