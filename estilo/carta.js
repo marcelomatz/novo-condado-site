@@ -44,22 +44,25 @@
 
 	function fichaDoLugar(id) {
 		const l = D.lugares[id]
-		const vidas = [...l.vidas].sort((a, b) => Number(D.carreiras[a].situacao !== 'aberta') - Number(D.carreiras[b].situacao !== 'aberta')).map((v) => {
+		// aqui ainda não abriu: a vida inteira está por vir, ou só este endereço dela
+		const porVir = (v) => D.carreiras[v].situacao !== 'aberta' || D.carreiras[v].lugares.some((x) => x.lugar === id && x.depois)
+		const vidas = [...l.vidas].sort((a, b) => Number(porVir(a)) - Number(porVir(b))).map((v) => {
 			const c = D.carreiras[v]
 			const aqui = c.lugares.find((x) => x.lugar === id)
 			const nota = [aqui && aqui.motivo, aqui && aqui.vocacao ? 'vocação da terra' : ''].filter(Boolean).join(' · ')
-			return el('li', 'gz-elo' + (v === vida ? ' gz-elo--vez' : ''), icone(c.icone), el('div', '', botao(c.nome, () => escolherVida(v)), ' ', selo(c.situacao !== 'aberta'), el('span', '', nota)))
+			return el('li', 'gz-elo' + (v === vida ? ' gz-elo--vez' : ''), icone(c.icone), el('div', '', botao(c.nome, () => escolherVida(v)), ' ', selo(porVir(v)), el('span', '', nota)))
 		})
 		const servicos = l.servicos.map((s) => el('li', 'gz-elo', icone(s.icone), el('div', '', el('b', '', s.nome), el('span', '', s.detalhe))))
 		const partes = [
 			cabeca('item-territory_map', l.nome, l.especie + ' · ' + l.territorio),
 			el('p', '', l.resumo),
+			l.anuncio ? el('p', 'gz-miudo', l.anuncio) : null,
 			bloco('Serviços abertos', servicos, 'Nenhum, por ora: leve o que for precisar.'),
 		]
 		if (l.predios.length) partes.push(el('p', 'gz-miudo', 'De pé, ainda sem quem atenda: ' + l.predios.join(', ') + '.'))
 		partes.push(bloco('Vidas ligadas ao lugar', vidas, 'Nenhuma anunciada por ora.'))
 		if (vida) partes.push(botao('Voltar à ficha: ' + D.carreiras[vida].nome, () => { lugar = ''; aplicar() }))
-		return partes
+		return partes.filter(Boolean)
 	}
 
 	function fichaDaVida(id) {

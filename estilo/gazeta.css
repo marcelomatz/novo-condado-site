@@ -272,6 +272,31 @@ a.coe-act { display: inline-block; text-decoration: none; }
 .gz-aviso { display: inline-block; padding: 0 5px; font-style: italic; font-size: 14px; line-height: 1.3; color: var(--gz-vermelho); border: 1px dashed currentColor; }
 .gz-depois .gz-selo { font-size: 17px; margin-left: 8px; }
 
+.gz--publico .gz-fina { margin-bottom: 14px; }
+.gz--publico h2 .gz-selo, .gz--publico h3 .gz-selo { font-size: 15px; margin-left: 8px; }
+.gz--publico .gz-fichas { grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); }
+.gz--publico .gz-adiante a { margin: 4px; }
+
+.gz-empregos { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px 18px; }
+.gz-emprego { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border: 1px dashed var(--coe-border-ink); }
+.gz-emprego > .coe-icon { flex: none; width: 46px; height: 46px; color: var(--coe-hud-ink-warn); }
+.gz-emprego > div { min-width: 0; }
+.gz-emprego h3 { margin-bottom: 2px; font-weight: 400; font-family: var(--coe-font-display); font-size: 20px; }
+.gz-emprego p { margin-bottom: 8px; font-size: 16px; line-height: 1.25; }
+.gz-emprego dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; margin: 0; font-size: 16px; line-height: 1.25; }
+.gz-emprego dt { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; color: var(--coe-ink-secondary); }
+.gz-emprego dd { margin: 0; }
+.gz-emprego--nota { border: 0; box-shadow: inset 0 0 0 1px var(--coe-border-ink), inset 0 0 0 3px var(--coe-bg-parchment), inset 0 0 0 4px var(--coe-border-ink); }
+.gz-emprego--nota p { margin: 0; font-style: italic; line-height: 1.35; }
+.gz-edital { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0 28px; }
+.gz-edital li { padding: 6px 0; font-size: 16px; line-height: 1.3; border-bottom: 1px dotted var(--coe-border-ink); }
+.gz-edital li b { display: block; font-weight: 400; font-family: var(--coe-font-display); font-size: 17px; }
+.gz-lugares--fazenda, .gz-lugares--cidades { flex-direction: row; flex-wrap: wrap; gap: 14px 16px; }
+.gz-tabela--companhias tbody th { white-space: normal; }
+.gz-tabela--companhias td { vertical-align: middle; }
+.gz-notas { margin: 14px 0 0; padding-left: 20px; }
+.gz-notas li { padding: 3px 0; }
+
 .gz--vidas .gz-fina { text-align: center; }
 .gz-filtro { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; margin: 0; padding: 10px 0; border: 0; border-top: 3px double var(--coe-border-ink); border-bottom: 3px double var(--coe-border-ink); }
 .gz-filtro legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -334,6 +359,12 @@ a.coe-act { display: inline-block; text-decoration: none; }
 	.gz-tabela--fichas td { padding: 0; border: 0; font-size: 16px; }
 	.gz-tabela--fichas td::before { content: attr(data-rotulo); display: block; font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; font-size: 13px; color: var(--coe-ink-secondary); }
 	.gz-tabela--fichas td.gz-estacoes { grid-column: 1 / -1; padding-top: 2px; }
+	.gz-tabela--companhias.gz-tabela--fichas tr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 12px; }
+	
+	.gz-lugares--cidades { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 10px; }
+	.gz-lugares--cidades .coe-placecard { padding-left: 6px; padding-right: 6px; }
+	.gz-lugares--cidades .coe-placecard__name { font-size: 19px; }
+	.gz-lugares--cidades .coe-placecard__region { letter-spacing: .06em; gap: 5px; }
 }
 
 @media (min-width: 1700px) {
