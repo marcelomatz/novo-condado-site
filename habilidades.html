@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Árvores de Ofício — Gazeta do Novo Condado</title>
+<meta name="description" content="Cada ofício do Condado toma tempo: os marcos de curioso a mestre, os dias de ofício e o que cada árvore abre.">
+<link rel="icon" href="img/brasao-icone.jpg">
+<link rel="stylesheet" href="kit-jogo/fontes.css">
+<link rel="stylesheet" href="kit-jogo/components.css">
+<link rel="stylesheet" href="kit-jogo/inventory.css">
+<link rel="stylesheet" href="estilo/gazeta.css">
+</head>
+<body class="gz gz--tema gz--habilidades">
+<a class="gz-pular" href="#conteudo">Ir ao texto</a>
+<nav class="gz-barra coe-iron" aria-label="Cadernos"><ul class="gz-barra__cadernos"><li><a href="index.html">Capa</a></li><li><a href="o-condado.html">A Terra</a></li><li><a href="vidas/index.html" aria-current="true">Vidas</a></li><li><a href="tudo-se-fabrica.html">Ofícios</a></li><li><a href="negocios.html">Negócios</a></li><li><a href="como-entrar.html">Entrar</a></li></ul><ul class="gz-barra__folhas" aria-label="Folhas de Vidas"><li><a href="vidas/index.html">Todas as vidas</a></li><li><a href="habilidades.html" aria-current="page">Árvores de ofício</a></li><li><a href="servico-publico.html">Serviço Público</a></li><li><a href="ficha.html">A Ficha</a></li><li><a href="caderno.html">Caderno de Bolso</a></li><li><a href="enterro-e-testamento.html">Enterro e testamento</a></li></ul></nav><script>(function(){function t(){document.querySelectorAll('.gz-barra ul').forEach(function(u){u.classList.remove('corre');if(u.scrollWidth>u.clientWidth+1)u.classList.add('corre');var a=u.querySelector('[aria-current]');if(a){var r=a.getBoundingClientRect(),q=u.getBoundingClientRect();if(r.left<q.left||r.right>q.right-40)u.scrollLeft+=r.left-q.left-(q.width-r.width)/2}})}t();addEventListener('load',t);addEventListener('resize',t)})()</script>
+<main id="conteudo" class="gz-folha coe-paper" tabindex="-1">
+
+
+<header class="gz-cabecalho gz-cabecalho--curto">
+	<p class="gz-orelha">Caderno<br>do aprendizado</p>
+	<h1 class="gz-nome">Árvores de Ofício</h1>
+	<p class="gz-orelha">Est. 1899<br>Lei · Terra · Ordem</p>
+</header>
+<p class="gz-data"><span>O que cada marco abre</span><span>Nada é da noite para o dia</span></p>
+
+<section aria-labelledby="t-abre">
+	<h2 id="t-abre" class="coe-title">O ofício e o tempo <span class="gz-selo gz-selo--em_breve">Em breve</span></h2>
+	<div class="gz-leitura gz-leitura--larga"><p class="gz-capitular">No Condado ninguém há de virar mestre da noite para o dia. Cada ofício tem a sua árvore, e cada galho se abre com tempo de trabalho: quem pega cedo e volta sempre, chega.</p>
+<p>De curioso a mestre vão cerca de quatro meses de jogo regular, coisa de quatro ou cinco dias por semana.</p></div>
+	<ul class="gz-edital gz-edital--seis">
+		<li><b>Dia de ofício.</b> É o dia de verdade em que o personagem fez ao menos quatro serviços daquele ofício, ou coisa de vinte minutos de trabalho. Conta uma vez por dia: fazer mais rende dinheiro, não rende marco.</li>
+		<li><b>Três ofícios por dia.</b> O mesmo dia conta para até três ofícios, os três primeiros em que se cumprir o mínimo.</li>
+		<li><b>Sem limite de ofícios.</b> Leva-se longe quantos ofícios se quiser. Só não se aprende tudo ao mesmo tempo.</li>
+		<li><b>Nada se perde.</b> Quem fica sem praticar não perde marco, ponto nem dia contado.</li>
+		<li><b>Um ponto por marco.</b> Cada marco dá um ponto, que se gasta num galho da árvore. Nem tudo se escolhe de uma vez.</li>
+		<li><b>Selo na ficha.</b> Oficial, artífice e mestre hão de ganhar selo na ficha do personagem.</li>
+	</ul>
+</section>
+
+<hr class="coe-rule">
+
+<section id="marcos" aria-labelledby="t-marcos">
+	<h2 id="t-marcos" class="coe-title">De curioso a mestre <span class="gz-selo gz-selo--em_breve">Em breve</span></h2>
+	<div class="gz-rolagem" tabindex="0" role="region" aria-label="Tabela dos marcos">
+	<table class="gz-tabela gz-tabela--fichas gz-tabela--marcos">
+		<caption class="gz-oculto">Os marcos de cada ofício: dias de ofício, quando se chega e o que é preciso para passar</caption>
+		<thead><tr><th scope="col">Marco</th><th scope="col">Dias de ofício</th><th scope="col">Mais ou menos</th><th scope="col">Para passar</th></tr></thead>
+		<tbody>
+		<tr><th scope="row">Curioso</th><td class="gz-valor" data-rotulo="dias de ofício">0</td><td data-rotulo="mais ou menos">no primeiro dia</td><td class="gz-marcos__passar" data-rotulo="para passar">Nada: basta chegar.</td></tr>
+		<tr><th scope="row">Aprendiz</th><td class="gz-valor" data-rotulo="dias de ofício">5</td><td data-rotulo="mais ou menos">na primeira semana</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias.</td></tr>
+		<tr><th scope="row">Praticante</th><td class="gz-valor" data-rotulo="dias de ofício">12</td><td data-rotulo="mais ou menos">na terceira semana</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias.</td></tr>
+		<tr><th scope="row">Oficial</th><td class="gz-valor" data-rotulo="dias de ofício">20</td><td data-rotulo="mais ou menos">no primeiro mês</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias e a lição de quem já é oficial, ou um livro.</td></tr>
+		<tr><th scope="row">Experiente</th><td class="gz-valor" data-rotulo="dias de ofício">32</td><td data-rotulo="mais ou menos">no segundo mês</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias.</td></tr>
+		<tr><th scope="row">Artífice</th><td class="gz-valor" data-rotulo="dias de ofício">45</td><td data-rotulo="mais ou menos">em dois meses e meio</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias e uma obra de oficial: um serviço bem-feito, à vista.</td></tr>
+		<tr><th scope="row">Contramestre</th><td class="gz-valor" data-rotulo="dias de ofício">58</td><td data-rotulo="mais ou menos">no terceiro mês</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias.</td></tr>
+		<tr><th scope="row">Mestre</th><td class="gz-valor" data-rotulo="dias de ofício">70</td><td data-rotulo="mais ou menos">no quarto mês</td><td class="gz-marcos__passar" data-rotulo="para passar">Os dias, a obra-prima julgada por um mestre e ter ensinado um aprendiz.</td></tr>
+		<tr><th scope="row">Mestre antigo</th><td class="gz-valor" data-rotulo="dias de ofício">110</td><td data-rotulo="mais ou menos">do sexto mês em diante</td><td class="gz-marcos__passar" data-rotulo="para passar">Guardado para os galhos que ainda virão.</td></tr>
+		</tbody>
+	</table>
+	</div>
+	<p>A lição é de gente para gente: quem sabe ensina quem está ao lado.</p>
+	<p>Enquanto não houver mestre no ofício, quem julga a obra-prima é a oficina do Estado, ou a administração.</p>
+	<p class="gz-miudo">Livro bem escrito encurta o caminho: veja <a href="imprensa.html#livros">os livros que ensinam</a>.</p>
+</section>
+
+<hr class="coe-rule">
+
+<section id="arvores" aria-labelledby="t-arvores">
+	<h2 id="t-arvores" class="coe-title">As árvores</h2>
+	<nav class="gz-indice-arvores" aria-label="Grupos de árvores"><ul><li><a href="#g-terra">A terra e o gado</a></li><li><a href="#g-mato">O mato, a serra e a água</a></li><li><a href="#g-oficinas">As oficinas</a></li><li><a href="#g-praca">A praça</a></li><li><a href="#g-saude">A saúde e os mortos</a></li><li><a href="#g-cargos">O trilho, a estrada, a lei e os cargos</a></li><li><a href="#g-estradas">As estradas e a sombra</a></li></ul></nav>
+<section class="gz-grupo" id="g-terra" aria-labelledby="t-g-terra">
+	<h3 id="t-g-terra" class="gz-titulo">A terra e o gado</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-lida">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-branding_iron"/></svg><h4>Lida com animais</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>mão calma: recolhe mais</dd><dt>Oficial</dt><dd>ordenha, ferro de marcar</dd><dt>Artífice</dt><dd>olho de criador (porte e vigor)</dd><dt>Mestre</dt><dd>linhagem: escolhe a cria</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">raça própria da casa</dd></dl>
+			<p class="gz-miudo">Há um começo desta arte no serviço de hoje; os marcos vêm em breve.</p>
+			<p class="gz-miudo">Percorrem: <a href="vidas/peao.html">Peão da fazenda do governo</a>, <a href="vidas/lavrador.html">Lavrador</a>, <a href="vidas/criador.html">Criador</a> e <a href="vidas/dono-fazenda.html">Dono de fazenda</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-saude_animal">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-medicine"/></svg><h4>Saúde animal</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>sinais de doença</dd><dt>Oficial</dt><dd>dose certa</dd><dt>Artífice</dt><dd>primeiros cuidados no curral</dd><dt>Mestre</dt><dd>salva o animal caído</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">criar remédio</dd></dl>
+			<p class="gz-miudo">Há um começo desta arte no serviço de hoje; os marcos vêm em breve.</p>
+			<p class="gz-miudo">Percorrem: <a href="vidas/criador.html">Criador</a>, <a href="vidas/domador.html">Domador</a>, <a href="vidas/estabulo.html">Dono de estábulo</a>, <a href="vidas/dono-fazenda.html">Dono de fazenda</a> e <a href="vidas/veterinario.html">Veterinário</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-veterinaria">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-vet_kit"/></svg><h4>Veterinária</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>diagnóstico</dd><dt>Oficial</dt><dd>vacina e tônico</dd><dt>Artífice</dt><dd>cirurgia</dd><dt>Mestre</dt><dd>epidemias</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">pesquisa e boletim do condado</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/veterinario.html">Veterinário</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-lavoura">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-hoe"/></svg><h4>Lavoura</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>semear na medida</dd><dt>Oficial</dt><dd>colheita cuidadosa</dd><dt>Artífice</dt><dd>leitura do tempo</dd><dt>Mestre</dt><dd>guarda a melhor semente</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">variedade própria</dd></dl>
+			<p class="gz-miudo">Há um começo desta arte no serviço de hoje; os marcos vêm em breve.</p>
+			<p class="gz-miudo">Percorrem: <a href="vidas/peao.html">Peão da fazenda do governo</a>, <a href="vidas/lavrador.html">Lavrador</a> e <a href="vidas/agronomo.html">Agrônomo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-terra_plantas">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-book_almanac"/></svg><h4>Terra e plantas</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>conhecer a terra</dd><dt>Oficial</dt><dd>pragas e calda</dd><dt>Artífice</dt><dd>correção e rotação</dd><dt>Mestre</dt><dd>laudo de agrônomo</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">enxerto e pomar</dd></dl>
+			<p class="gz-miudo">Há um começo desta arte no serviço de hoje; os marcos vêm em breve.</p>
+			<p class="gz-miudo">Percorrem: <a href="vidas/agronomo.html">Agrônomo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-doma">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-lasso"/></svg><h4>Doma e cavalos</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>cabresto e corda</dd><dt>Oficial</dt><dd>primeira montaria</dd><dt>Artífice</dt><dd>doma para um serviço (carga, corrida, sela)</dd><dt>Mestre</dt><dd>cavalo que não refuga</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">cria de cavalos de fama</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/domador.html">Domador</a> e <a href="vidas/estabulo.html">Dono de estábulo</a>.</p>
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-mato" aria-labelledby="t-g-mato">
+	<h3 id="t-g-mato" class="gz-titulo">O mato, a serra e a água</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-ervas">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-herb_yarrow"/></svg><h4>Ervas</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>reconhece e tira dois ramos</dd><dt>Oficial</dt><dd>cozidos de erva</dd><dt>Artífice</dt><dd>unguentos</dd><dt>Mestre</dt><dd>saber das antigas</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">benzer e ervas raras</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/boticario.html">Boticário</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-caca">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fam-rifle"/></svg><h4>Caça e rastro</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>rastro</dd><dt>Oficial</dt><dd>couro inteiro</dd><dt>Artífice</dt><dd>tiro limpo, sem estragar a pele</dd><dt>Mestre</dt><dd>caça grande e peça lendária</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">armadilhas e guia de caçada</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/cacador.html">Caçador</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-lenha">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fam-hatchet"/></svg><h4>Lenha e derrubada</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>machado certo</dd><dt>Oficial</dt><dd>escolher a árvore</dd><dt>Artífice</dt><dd>tábua reta</dd><dt>Mestre</dt><dd>madeira de lei</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">replantio e serraria</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/lenhador.html">Lenhador</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-mineracao">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-gold_nugget"/></svg><h4>Mineração e garimpo</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>bateia</dd><dt>Oficial</dt><dd>ler o veio</dd><dt>Artífice</dt><dd>escora e explosivo</dd><dt>Mestre</dt><dd>filão</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">fundição na boca da mina</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/minerador.html">Minerador</a> e <a href="vidas/garimpeiro.html">Garimpeiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-pesca">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-rope"/></svg><h4>Pesca e barco</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>linha e isca</dd><dt>Oficial</dt><dd>rede</dd><dt>Artífice</dt><dd>barco pequeno</dd><dt>Mestre</dt><dd>navegação no lago</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">mar aberto e Guarma</dd></dl>
+			
+			
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-oficinas" aria-labelledby="t-g-oficinas">
+	<h3 id="t-g-oficinas" class="gz-titulo">As oficinas</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-cozinha">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-canned_beans"/></svg><h4>Cozinha</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>menos queima</dd><dt>Oficial</dt><dd>conservas</dd><dt>Artífice</dt><dd>prato de casa</dd><dt>Mestre</dt><dd>receita assinada</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">banquete e cozinha de companhia</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/cozinheiro.html">Cozinheiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-botica">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-tonic"/></svg><h4>Botica</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>pesar e misturar</dd><dt>Oficial</dt><dd>tônicos</dd><dt>Artífice</dt><dd>remédios de receita</dd><dt>Mestre</dt><dd>fórmula própria</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">laboratório</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/boticario.html">Boticário</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-ferraria">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-hammer"/></svg><h4>Ferraria</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>malhar e temperar</dd><dt>Oficial</dt><dd>ferraduras e ferramentas</dd><dt>Artífice</dt><dd>peças para armeiro e carroça</dd><dt>Mestre</dt><dd>aço de primeira</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">caldeira e peças de locomotiva</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/ferreiro.html">Ferreiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-curtume">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-pelt_deer"/></svg><h4>Curtume e selaria</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>curtir</dd><dt>Oficial</dt><dd>correias e bolsas</dd><dt>Artífice</dt><dd>sela sob medida</dd><dt>Mestre</dt><dd>sela assinada</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">arreios de competição</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/curtidor.html">Curtidor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-marcenaria">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-crate_small"/></svg><h4>Marcenaria</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>serra e encaixe</dd><dt>Oficial</dt><dd>móveis e cabos</dd><dt>Artífice</dt><dd>rodas e carroças</dd><dt>Mestre</dt><dd>carruagem</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">casas e pontes</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/marceneiro.html">Marceneiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-armas">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fam-revolver"/></svg><h4>Armas</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>limpar e azeitar</dd><dt>Oficial</dt><dd>conserto</dd><dt>Artífice</dt><dd>montar arma</dd><dt>Mestre</dt><dd>arma sob encomenda</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">gravação e arma longa</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/armeiro.html">Armeiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-costura">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-cloth"/></svg><h4>Costura: alfaiate e modista</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>remendo</dd><dt>Oficial</dt><dd>peça sob medida</dd><dt>Artífice</dt><dd>coleção da estação</dd><dt>Mestre</dt><dd>peça assinada</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">chapelaria e calçado</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/alfaiate.html">Alfaiate</a> e <a href="vidas/modista.html">Modista</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-ourivesaria">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-gold_bar"/></svg><h4>Ourivesaria</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>solda fina</dd><dt>Oficial</dt><dd>gravar</dd><dt>Artífice</dt><dd>joia</dd><dt>Mestre</dt><dd>peça de encomenda rica</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">relojoaria</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/artesao.html">Artesão</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-escrivaninha">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-inkwell"/></svg><h4>Escrivaninha</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>letra e tinta</dd><dt>Oficial</dt><dd>impressos e cartas</dd><dt>Artífice</dt><dd>selos e encadernação</dd><dt>Mestre</dt><dd>(às escondidas) falsificar</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">tipografia e jornal</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/artesao.html">Artesão</a> e <a href="vidas/escritor.html">Escritor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-jornalismo">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-journal_sheet"/></svg><h4>Jornalismo</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>nota de rua</dd><dt>Oficial</dt><dd>matéria assinada</dd><dt>Artífice</dt><dd>investigação</dd><dt>Mestre</dt><dd>a pena que o condado lê</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">correspondente e telégrafo</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/jornalista.html">Jornalista</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-tipografia">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fi-ficha"/></svg><h4>Tipografia</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>compor a linha</dd><dt>Oficial</dt><dd>imprimir sem borrar</dd><dt>Artífice</dt><dd>gravura</dd><dt>Mestre</dt><dd>livro de luxo</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">prensa a vapor</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/tipografo.html">Tipógrafo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-edicao">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fi-livro"/></svg><h4>Edição</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>datilografar sem erro</dd><dt>Oficial</dt><dd>revisar e ordenar</dd><dt>Artífice</dt><dd>capa e montagem</dd><dt>Mestre</dt><dd>edição de luxo</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">coleção da casa</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/editor.html">Editor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-desenho">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-herbarium"/></svg><h4>Desenho e ilustração</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>esboço</dd><dt>Oficial</dt><dd>desenho</dd><dt>Artífice</dt><dd>prancha</dd><dt>Mestre</dt><dd>retrato e cena</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">gravura em chapa e cartaz</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/ilustrador.html">Ilustrador</a>.</p>
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-praca" aria-labelledby="t-g-praca">
+	<h3 id="t-g-praca" class="gz-titulo">A praça</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-comercio">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-place-store"/></svg><h4>Comércio e balcão</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>peso justo</dd><dt>Oficial</dt><dd>conta e estoque</dd><dt>Artífice</dt><dd>comprar bem</dd><dt>Mestre</dt><dd>a freguesia é sua</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">rede de casas</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/comerciante.html">Comerciante</a>, <a href="vidas/balconista.html">Balconista</a> e <a href="vidas/gestor.html">Gestor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-mercado">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-telegram"/></svg><h4>Negócio e mercado</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>preços da praça</dd><dt>Oficial</dt><dd>frete entre cidades</dd><dt>Artífice</dt><dd>leilão e contrato</dd><dt>Mestre</dt><dd>ler a estação antes dos outros</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">companhia e ações</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/atravessador.html">Atravessador</a>, <a href="vidas/investidor.html">Investidor</a> e <a href="vidas/leiloeiro.html">Leiloeiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-administracao">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-notebook"/></svg><h4>Administração</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>livro-caixa</dd><dt>Oficial</dt><dd>escalar gente</dd><dt>Artífice</dt><dd>metas e gestor</dd><dt>Mestre</dt><dd>várias casas</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">companhia no condado</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/criador.html">Criador</a>, <a href="vidas/dono-fazenda.html">Dono de fazenda</a>, <a href="vidas/banqueiro.html">Banqueiro</a>, <a href="vidas/gestor.html">Gestor</a> e <a href="vidas/editor.html">Editor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-escrituracao">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-place-bank"/></svg><h4>Escrituração (banco)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>letra legível</dd><dt>Oficial</dt><dd>partidas dobradas</dd><dt>Artífice</dt><dd>crédito e penhor</dd><dt>Mestre</dt><dd>cofre e auditoria</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">casa bancária</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/banqueiro.html">Banqueiro</a>.</p>
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-saude" aria-labelledby="t-g-saude">
+	<h3 id="t-g-saude" class="gz-titulo">A saúde e os mortos</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-socorros">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-bandage"/></svg><h4>Primeiros socorros</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>atadura</dd><dt>Oficial</dt><dd>tala e torniquete</dd><dt>Artífice</dt><dd>mãos limpas</dd><dt>Mestre</dt><dd>quem primeiro</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">socorro de campo</dd></dl>
+			<p class="gz-miudo">Há um começo desta arte no serviço de hoje; os marcos vêm em breve.</p>
+			<p class="gz-miudo">Percorrem: <a href="vidas/socorrista.html">Socorrista</a> e <a href="vidas/medico.html">Médico</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-medicina">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-place-clinic"/></svg><h4>Medicina</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>diagnóstico</dd><dt>Oficial</dt><dd>botica do consultório</dd><dt>Artífice</dt><dd>ossos</dd><dt>Mestre</dt><dd>cirurgia</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">antissepsia e escola</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/medico.html">Médico</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-funebre">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-fam-lantern"/></svg><h4>Ofício fúnebre</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>cova no prumo</dd><dt>Oficial</dt><dd>preparar o corpo</dd><dt>Artífice</dt><dd>velório</dd><dt>Mestre</dt><dd>exame: diz do que morreu</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">cemitério da família e lápides finas</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/coveiro.html">Coveiro</a>.</p>
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-cargos" aria-labelledby="t-g-cargos">
+	<h3 id="t-g-cargos" class="gz-titulo">O trilho, a estrada, a lei e os cargos</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-locomotiva">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-place-station"/></svg><h4>Locomotiva</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>fornalha</dd><dt>Oficial</dt><dd>conduzir</dd><dt>Artífice</dt><dd>carga pesada e serra</dd><dt>Mestre</dt><dd>manter horário em qualquer tempo</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">oficina de vagão</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/maquinista.html">Maquinista</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-bordo">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-train_ticket"/></svg><h4>Serviço de bordo e telégrafo</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>bilhetes</dd><dt>Oficial</dt><dd>manifesto de carga</dd><dt>Artífice</dt><dd>telégrafo</dd><dt>Mestre</dt><dd>chefe de trem</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">linha nova</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/condutor.html">Condutor</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-redeas">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-letter"/></svg><h4>Rédeas e carroça (cocheiro e carteiro)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>atrelar</dd><dt>Oficial</dt><dd>carga sem perda</dd><dt>Artífice</dt><dd>estrada ruim e noite</dd><dt>Mestre</dt><dd>diligência</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">comboio</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/cocheiro.html">Cocheiro</a> e <a href="vidas/carteiro.html">Carteiro</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-lei">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-place-sheriff"/></svg><h4>Lei e ordem (xerife)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>ronda</dd><dt>Oficial</dt><dd>prender e registrar</dd><dt>Artífice</dt><dd>investigar</dd><dt>Mestre</dt><dd>comandar ajudantes</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">polícia do condado</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/xerife.html">Xerife</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-justica">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-handcuffs"/></svg><h4>Justiça (juiz)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>autos</dd><dt>Oficial</dt><dd>audiência</dd><dt>Artífice</dt><dd>sentença</dd><dt>Mestre</dt><dd>jurisprudência</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">tribunal de apelação</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/juiz.html">Juiz</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-governo">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-certificate"/></svg><h4>Governo (prefeito)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>orçamento</dd><dt>Oficial</dt><dd>obras</dd><dt>Artífice</dt><dd>impostos</dd><dt>Mestre</dt><dd>governo do território</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">assembleia</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/prefeito.html">Prefeito</a>.</p>
+		</li>
+	</ul>
+</section>
+<section class="gz-grupo" id="g-estradas" aria-labelledby="t-g-estradas">
+	<h3 id="t-g-estradas" class="gz-titulo">As estradas e a sombra</h3>
+	<ul class="gz-arvores">
+		<li class="gz-arvore" id="arvore-picadeiro">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-star"/></svg><h4>Picadeiro (circo)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>número simples</dd><dt>Oficial</dt><dd>montaria de espetáculo</dd><dt>Artífice</dt><dd>tiro e laço de mostra</dd><dt>Mestre</dt><dd>atração principal</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">companhia própria</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/circo.html">Artista de circo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-caravana">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-horse-health"/></svg><h4>Caravana (ciganos)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>consertar no caminho</dd><dt>Oficial</dt><dd>troca e barganha</dd><dt>Artífice</dt><dd>tachos e cobre</dd><dt>Mestre</dt><dd>guia das estradas</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">feira itinerante</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/cigano.html">Vida cigana</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-povo">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-territory_map"/></svg><h4>Saberes de um povo</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>a língua e as regras</dd><dt>Oficial</dt><dd>o que o povo ensina a quem aceita</dd><dt>Artífice</dt><dd>ofício do povo</dd><dt>Mestre</dt><dd>voz no conselho</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">definido por cada povo</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/povo-nativo.html">Entre um povo nativo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-mao_leve">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-item-lockpick"/></svg><h4>Mão leve (sombra)</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>fechadura simples</dd><dt>Oficial</dt><dd>passar despercebido</dd><dt>Artífice</dt><dd>cofre</dd><dt>Mestre</dt><dd>golpe planejado</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">receptação e rede</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/submundo.html">O submundo</a>.</p>
+		</li>
+		<li class="gz-arvore" id="arvore-pirataria">
+			<div class="gz-arvore__topo"><svg class="coe-icon" aria-hidden="true" focusable="false"><use href="#coe-i-compass-rose"/></svg><h4>Pirataria</h4><span class="gz-selo gz-selo--em_breve">Em breve</span></div>
+			<dl><dt>Aprendiz</dt><dd>a bordo</dd><dt>Oficial</dt><dd>abordagem</dd><dt>Artífice</dt><dd>contrabando</dd><dt>Mestre</dt><dd>capitão</dd><dt class="gz-arvore__depois">Mais adiante</dt><dd class="gz-arvore__depois">frota</dd></dl>
+			
+			<p class="gz-miudo">Percorrem: <a href="vidas/pirata.html">Pirata</a>.</p>
+		</li>
+	</ul>
+</section>
+</section>
+
+<hr class="coe-rule">
+
+<section aria-labelledby="t-depois">
+	<h2 id="t-depois" class="coe-title">A árvore ainda há de crescer <span class="gz-selo gz-selo--em_breve">Em breve</span></h2>
+	<div class="gz-leitura gz-leitura--larga"><p>A árvore é aberta: marcos e galhos novos entram no fim, sem mexer no que já foi conquistado.</p>
+	<p>Os dias continuam a contar acima do último marco, para o veterano não recomeçar do zero quando a árvore crescer.</p>
+	<p>Galho novo não tira nada de ninguém. Se algum galho sair, o ponto volta a quem o gastou.</p></div>
+	<h3 class="gz-titulinho">E o serviço de prefeitura?</h3>
+	<p class="gz-leitura gz-leitura--larga">O dia de serviço conta na árvore grande a que o emprego leva, até o marco de praticante. Dali em diante, só sobe quem faz o ofício de verdade. O aumento de paga do serviço continua. <a href="servico-publico.html#prefeitura">Os empregos de prefeitura</a>.</p>
+</section>
+
+<p class="gz-adiante"><a class="coe-btn" href="vidas/index.html">As vidas do Condado</a> <a class="coe-btn" href="ficha.html">A ficha e os selos</a> <a class="coe-btn" href="imprensa.html">Imprensa e livros</a></p>
+</main>
+<footer class="gz-rodape">
+<nav class="gz-mapa-site" aria-label="Todas as folhas"><ul><li><b>A Terra</b><ul><li><a href="o-condado.html">O Condado</a></li><li><a href="a-carta.html">A Carta</a></li><li><a href="clima.html">Clima e estações</a></li><li><a href="povos-e-caravanas.html">Povos e Caravanas</a></li><li><a href="aguas-e-guarma.html">Águas e Guarma</a></li></ul></li><li><b>Vidas</b><ul><li><a href="vidas/index.html">Todas as vidas</a></li><li><a href="habilidades.html">Árvores de ofício</a></li><li><a href="servico-publico.html">Serviço Público</a></li><li><a href="ficha.html">A Ficha</a></li><li><a href="caderno.html">Caderno de Bolso</a></li><li><a href="enterro-e-testamento.html">Enterro e testamento</a></li></ul></li><li><b>Ofícios</b><ul><li><a href="tudo-se-fabrica.html">Tudo se fabrica</a></li><li><a href="artesanatos.html">Artesanatos</a></li><li><a href="imprensa.html">Imprensa e livros</a></li><li><a href="roupas.html">Roupas e modas</a></li><li><a href="cavalos.html">Cavalos e estábulos</a></li><li><a href="caca-e-acampamento.html">Caça e Acampamento</a></li></ul></li><li><b>Negócios</b><ul><li><a href="negocios.html">Pelo país</a></li><li><a href="precos.html">Preços da praça</a></li></ul></li><li><b>Entrar</b><ul><li><a href="como-entrar.html">Como entrar</a></li><li><a href="a-chegada.html">A Chegada</a></li></ul></li></ul></nav>
+<p><b>Gazeta do Novo Condado</b> · Est. 1899 · Lei · Terra · Ordem</p>
+<p>Nota do impressor: o Novo Condado é um servidor de interpretação de personagens (roleplay) de Red Dead Redemption 2, pelo RedM, sem vínculo com a Rockstar Games nem com a Take-Two.</p>
+</footer>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+<defs><clipPath id="coe-c-fam-hatchet-1"><path d="M24 8C30 3 40 6 44 14C45 20 42 26 38 28C37 22 33 19 28 20L24 17Z"/></clipPath>
+<clipPath id="coe-c-fam-revolver-1"><path d="M9 27L19 27L15 43L5 40Z"/></clipPath>
+<clipPath id="coe-c-fam-rifle-1"><path d="M-3 26L11 21H17V28H13L-1 35Z"/></clipPath>
+<clipPath id="coe-c-horse-health-1"><path d="M8 43C8 30 12 18 20 11L21.5 4L25.5 10.5C30 13 36 22 40.5 30C42 33 41.5 37 38 38C35.5 38.8 33.5 37.5 32.5 35.5C30.5 32 28 30.5 26 30.5C25 35 24.5 39 26 43Z"/></clipPath>
+<clipPath id="coe-c-horse-health-2"><path d="M8 43C8 30 12 18 20 11L21.5 4L25.5 10.5C30 13 36 22 40.5 30C42 33 41.5 37 38 38C35.5 38.8 33.5 37.5 32.5 35.5C30.5 32 28 30.5 26 30.5C25 35 24.5 39 26 43Z"/></clipPath>
+<clipPath id="coe-c-item-bandage-1"><path d="M6 21a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"/></clipPath>
+<clipPath id="coe-c-item-book_almanac-1"><path d="M8 6H15V42H8Z"/></clipPath>
+<clipPath id="coe-c-item-branding_iron-1"><path d="M5 25H23V43H5Z"/></clipPath>
+<clipPath id="coe-c-item-canned_beans-1"><path d="M30 12H38V40H30Z"/></clipPath>
+<clipPath id="coe-c-item-crate_small-1"><path d="M34 14L43 8V34L34 42Z"/></clipPath>
+<clipPath id="coe-c-item-gold_bar-1"><path d="M36 26L44 20L47 33L40 40Z"/></clipPath>
+<clipPath id="coe-c-item-gold_bar-2"><path d="M5 26H36L40 40H1Z"/></clipPath>
+<clipPath id="coe-c-item-gold_nugget-1"><path d="M35 21L42 26L40 35L32 41L27 34Z"/></clipPath>
+<clipPath id="coe-c-item-hoe-1"><path d="M39 6L14 7L9 22L14 24L34 13Z"/></clipPath>
+<clipPath id="coe-c-item-inkwell-1"><path d="M20 28H26L29 43H20Z"/></clipPath>
+<clipPath id="coe-c-item-letter-1"><path d="M30 9L40 19H30Z"/></clipPath>
+<clipPath id="coe-c-item-lockpick-1"><path d="M3 39L9 33L19 43L13 47Z"/></clipPath>
+<clipPath id="coe-c-item-medicine-1"><path d="M24 13H30V36H24Z"/></clipPath>
+<clipPath id="coe-c-item-notebook-1"><path d="M8 6H15V42H8Z"/></clipPath>
+<clipPath id="coe-c-item-territory_map-1"><path d="M17 8L31 13V40L17 35Z"/></clipPath>
+<clipPath id="coe-c-item-tonic-1"><path d="M30 20C40 26 42 40 26 43C35 39 36 28 30 20Z"/></clipPath>
+<clipPath id="coe-c-item-vet_kit-1"><path d="M34 19C40 20 44 24 44 30V42H34Z"/></clipPath>
+<clipPath id="coe-c-place-clinic-1"><path d="M6 21C6 19 8 18 10 18H38C40 18 42 19 42 21V37C42 38.5 41 39.5 39.5 39.5H8.5C7 39.5 6 38.5 6 37Z"/></clipPath>
+<clipPath id="coe-c-place-clinic-2"><path d="M6 21C6 19 8 18 10 18H38C40 18 42 19 42 21V37C42 38.5 41 39.5 39.5 39.5H8.5C7 39.5 6 38.5 6 37Z"/></clipPath>
+<clipPath id="coe-c-place-sheriff-1"><path d="M24 8.5L28.2 19.2L39.7 19.9L30.8 27.2L33.7 38.3L24 32.2L14.3 38.3L17.2 27.2L8.3 19.9L19.8 19.2Z"/></clipPath>
+<clipPath id="coe-c-place-station-1"><path d="M14 24a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"/></clipPath>
+<clipPath id="coe-c-place-station-2"><path d="M14 24a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"/></clipPath>
+<clipPath id="coe-c-place-store-1"><path d="M13 7H35C39.5 14 39.5 34 35 41H13C8.5 34 8.5 14 13 7Z"/></clipPath>
+<clipPath id="coe-c-place-store-2"><path d="M13 7H35C39.5 14 39.5 34 35 41H13C8.5 34 8.5 14 13 7Z"/></clipPath></defs>
+<symbol id="coe-i-compass-rose" viewBox="0 0 48 48"><title>bússola</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M26.9 17.5L34 14L30.5 21.1M30.5 26.9L34 34L26.9 30.5M21.1 30.5L14 34L17.5 26.9M17.5 21.1L14 14L21.1 17.5" stroke-width="1.5"/><path d="M24 3L27.5 20.5L45 24L27.5 27.5L24 45L20.5 27.5L3 24L20.5 20.5Z" stroke-width="1.8"/><path d="M24 3L27.5 20.5L24 24ZM45 24L27.5 27.5L24 24ZM24 45L20.5 27.5L24 24ZM3 24L20.5 20.5L24 24Z" fill="currentColor" stroke="none"/></g></symbol>
+<symbol id="coe-i-fam-hatchet" viewBox="0 0 48 48"><title>machadinha</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 44L32 13" stroke-width="4"/><path d="M9 44L13 38.500" stroke-width="1.5"/><path d="M-48 52L8 -4M-45.8 52L10.2 -4M-43.6 52L12.4 -4M-41.4 52L14.6 -4M-39.2 52L16.8 -4M-37 52L19 -4M-34.8 52L21.2 -4M-32.6 52L23.4 -4M-30.4 52L25.6 -4M-28.2 52L27.8 -4M-26 52L30 -4M-23.8 52L32.2 -4M-21.6 52L34.4 -4M-19.4 52L36.6 -4M-17.2 52L38.8 -4M-15 52L41 -4M-12.8 52L43.2 -4M-10.6 52L45.4 -4M-8.4 52L47.6 -4M-6.2 52L49.8 -4M-4 52L52 -4M-1.8 52L54.2 -4M0.4 52L56.4 -4M2.6 52L58.6 -4M4.8 52L60.8 -4M7 52L63 -4M9.2 52L65.2 -4M11.4 52L67.4 -4M13.6 52L69.6 -4M15.8 52L71.8 -4M18 52L74 -4M20.2 52L76.2 -4M22.4 52L78.4 -4M24.6 52L80.6 -4M26.8 52L82.8 -4M29 52L85 -4M31.2 52L87.2 -4M33.4 52L89.4 -4M35.6 52L91.6 -4M37.8 52L93.8 -4" stroke-width="1" clip-path="url(#coe-c-fam-hatchet-1)"/><path d="M24 8C30 3 40 6 44 14C45 20 42 26 38 28C37 22 33 19 28 20L24 17Z"/><path d="M30 7L35 15" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-fam-lantern" viewBox="0 0 48 48"><title>lampião ou tocha</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10C17 1 31 1 31 10" stroke-width="2.2"/><path d="M14 16L18 10H30L34 16Z" stroke-width="2.2"/><path d="M15 16C11 24 11 30 15 37H33C37 30 37 24 33 16Z"/><path d="M12 37H36V43H12Z" stroke-width="2.4"/><path d="M18 17C15 24 15 30 18 36M30 17C33 24 33 30 30 36" stroke-width="1.5"/><path d="M24 21C28 26 29 29 27 31.500C25.500 34 22.500 34 21 31.500C19 29 20 26 24 21Z" fill="currentColor" stroke-width="1"/></g></symbol>
+<symbol id="coe-i-fam-revolver" viewBox="0 0 48 48"><title>revólver</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.8 52L10.2 -4M-43.6 52L12.4 -4M-41.4 52L14.6 -4M-39.2 52L16.8 -4M-37 52L19 -4M-34.8 52L21.2 -4M-32.6 52L23.4 -4M-30.4 52L25.6 -4M-28.2 52L27.8 -4M-26 52L30 -4M-23.8 52L32.2 -4M-21.6 52L34.4 -4M-19.4 52L36.6 -4M-17.2 52L38.8 -4M-15 52L41 -4M-12.8 52L43.2 -4M-10.6 52L45.4 -4M-8.4 52L47.6 -4M-6.2 52L49.8 -4M-4 52L52 -4M-1.8 52L54.2 -4M0.4 52L56.4 -4M2.6 52L58.6 -4M4.8 52L60.8 -4M7 52L63 -4M9.2 52L65.2 -4M11.4 52L67.4 -4M13.6 52L69.6 -4M15.8 52L71.8 -4M18 52L74 -4M20.2 52L76.2 -4M22.4 52L78.4 -4M24.6 52L80.6 -4M26.8 52L82.8 -4M29 52L85 -4M31.2 52L87.2 -4M33.4 52L89.4 -4M35.6 52L91.6 -4M37.8 52L93.8 -4" stroke-width="1" clip-path="url(#coe-c-fam-revolver-1)"/><path d="M18 15H45V21H27" stroke-width="2.4"/><path d="M8 15H18V27H9C9 22 8 19 8 15Z" stroke-width="2"/><path d="M17 17H28V27H17Z" stroke-width="2.4"/><path d="M17 20.500H28M17 24H28" stroke-width="1.5"/><path d="M9 27L5 40L15 43L19 27Z"/><path d="M19 27C19 34 27 34 28 27" stroke-width="2"/><path d="M23 27V31" stroke-width="1.5"/><path d="M10 15L7 11" stroke-width="2.4"/><path d="M43 15V12" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-fam-rifle" viewBox="0 0 48 48"><title>rifle</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-32 24 24)"><path d="M-48 52L8 -4M-46 52L10 -4M-44 52L12 -4M-42 52L14 -4M-40 52L16 -4M-38 52L18 -4M-36 52L20 -4M-34 52L22 -4M-32 52L24 -4M-30 52L26 -4M-28 52L28 -4M-26 52L30 -4M-24 52L32 -4M-22 52L34 -4M-20 52L36 -4M-18 52L38 -4M-16 52L40 -4M-14 52L42 -4M-12 52L44 -4M-10 52L46 -4M-8 52L48 -4M-6 52L50 -4M-4 52L52 -4M-2 52L54 -4M0 52L56 -4M2 52L58 -4M4 52L60 -4M6 52L62 -4M8 52L64 -4M10 52L66 -4M12 52L68 -4M14 52L70 -4M16 52L72 -4M18 52L74 -4M20 52L76 -4M22 52L78 -4M24 52L80 -4M26 52L82 -4M28 52L84 -4M30 52L86 -4M32 52L88 -4M34 52L90 -4M36 52L92 -4M38 52L94 -4M40 52L96 -4" stroke-width="1" clip-path="url(#coe-c-fam-rifle-1)"/><path d="M-3 26L11 21H17V28H13L-1 35Z" stroke-width="2.2"/><path d="M17 22H43V27H17Z" stroke-width="1.5" fill="currentColor"/><path d="M43 23H51" stroke-width="2.4"/><path d="M14 12H36V16H14Z" stroke-width="2"/><path d="M14 10.5V17.5M36 10.5V17.5" stroke-width="2.6"/><path d="M20 16V22M30 16V22" stroke-width="1.5"/><path d="M20 27C20 32 26 32 26 27" stroke-width="1.5"/></g></g></symbol>
+<symbol id="coe-i-fi-ficha" viewBox="0 0 48 48"><title>Folha de serviços</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H33L40 12V43H9ZM33 5V12H40"/><path d="M15 17H30M15 23H34M15 29H24" stroke-width="2"/><circle cx="32" cy="35" r="6"/><path d="M32 32v6M29 35h6" stroke-width="1.6"/></g></symbol>
+<symbol id="coe-i-fi-livro" viewBox="0 0 48 48"><title>Livro da casa</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 11C18 7 10 7 4 10V39C10 36 18 37 24 41C30 37 38 36 44 39V10C38 7 30 7 24 11ZM24 11V41"/><path d="M9 17H19M9 23H19M9 29H16M29 17H39M29 23H39M29 29H36" stroke-width="2"/></g></symbol>
+<symbol id="coe-i-hammer" viewBox="0 0 48 48"><title>muito gasta</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 42L29 21" stroke-width="6"/><path d="M19 9L28 3L45 20L39 29L33 24L27 18Z" fill="currentColor" stroke-width="2"/></g></symbol>
+<symbol id="coe-i-herbarium" viewBox="0 0 48 48"><title>descobertas</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12C18 7 9 7 4 10V40C9 37 18 37 24 42C30 37 39 37 44 40V10C39 7 30 7 24 12ZM24 12V42"/><path d="M14 33V18M14 27L8 22M14 24L20 18M14 18C11 15 13 12 14 12C16 13 17 15 14 18Z" stroke-width="2"/><path d="M29 18H39M29 24H39M29 30H36" stroke-width="2"/></g></symbol>
+<symbol id="coe-i-horse-health" viewBox="0 0 48 48"><title>vida da montaria</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M43.8 55.2L-55.2 -43.8M41.9 57.1L-57.1 -41.9M40 59L-59 -40M38.1 60.9L-60.9 -38.1M36.2 62.8L-62.8 -36.2M34.3 64.7L-64.7 -34.3M32.4 66.6L-66.6 -32.4M30.5 68.5L-68.5 -30.5M28.6 70.4L-70.4 -28.6" stroke-width="1.2" clip-path="url(#coe-c-horse-health-1)"/><path d="M38.2 60.8L28.3 70.7M36.3 58.9L26.4 68.8M34.4 57L24.5 66.9M32.5 55.1L22.6 65M30.5 53.2L20.6 63.1M28.6 51.3L18.7 61.2M26.7 49.4L16.8 59.3M24.8 47.4L14.9 57.3M22.9 45.5L13 55.4M21 43.6L11.1 53.5M19.1 41.7L9.2 51.6M17.2 39.8L7.3 49.7M15.3 37.9L5.4 47.8M13.4 36L3.5 45.9M11.5 34.1L1.6 44M9.5 32.2L-0.4 42.1M7.6 30.3L-2.3 40.2M5.7 28.4L-4.2 38.3M3.8 26.4L-6.1 36.3M1.9 24.5L-8 34.4M0 22.6L-9.9 32.5M-1.9 20.7L-11.8 30.6M-3.8 18.8L-13.7 28.7M-5.7 16.9L-15.6 26.8M-7.6 15L-17.5 24.9M-9.5 13.1L-19.4 23M-11.5 11.2L-21.4 21.1M-13.4 9.3L-23.3 19.2M-15.3 7.4L-25.2 17.3M-17.2 5.4L-27.1 15.3M-19.1 3.5L-29 13.4M-21 1.6L-30.9 11.5M-22.9 -0.3L-32.8 9.6M-24.8 -2.2L-34.7 7.7M-26.7 -4.1L-36.6 5.8M-28.6 -6L-38.5 3.9M-30.5 -7.9L-40.4 2M-32.5 -9.8L-42.4 0.1M-34.4 -11.7L-44.3 -1.8M-36.3 -13.6L-46.2 -3.7M-38.2 -15.6L-48.1 -5.7M-40.1 -17.5L-50 -7.6M-42 -19.4L-51.9 -9.5M-43.9 -21.3L-53.8 -11.4M-45.8 -23.2L-55.7 -13.3M-47.7 -25.1L-57.6 -15.2M-49.6 -27L-59.5 -17.1M-51.5 -28.9L-61.4 -19M-53.5 -30.8L-63.4 -20.9M-55.4 -32.7L-65.3 -22.8M-57.3 -34.6L-67.2 -24.7M-59.2 -36.6L-69.1 -26.7" stroke-width="1" clip-path="url(#coe-c-horse-health-2)"/><path d="M8 43C8 30 12 18 20 11L21.5 4L25.5 10.5C30 13 36 22 40.5 30C42 33 41.5 37 38 38C35.5 38.8 33.5 37.5 32.5 35.5C30.5 32 28 30.5 26 30.5C25 35 24.5 39 26 43"/><path d="M19.6 10.6L18 5L20.8 8.2" stroke-width="1.8"/><circle cx="27.6" cy="18.6" r="1.6" fill="currentColor" stroke="none"/><path d="M37.6 32.6q1.5-.9 2.1.8M34.5 36.4L38 35.4M24.5 20.5C27.3 24.5 27.5 28 26 30.5" stroke-width="1.5"/><path d="M14.5 16L10.5 15.5M11.5 21.5L7.5 22M9.6 27.5L5.6 29" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-bandage" viewBox="0 0 48 48"><title>Atadura</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-44.6 52L11.4 -4M-41.2 52L14.8 -4M-37.8 52L18.2 -4M-34.4 52L21.6 -4M-31 52L25 -4M-27.6 52L28.4 -4M-24.2 52L31.8 -4M-20.8 52L35.2 -4M-17.4 52L38.6 -4M-14 52L42 -4M-10.6 52L45.4 -4M-7.2 52L48.8 -4M-3.8 52L52.2 -4M-0.4 52L55.6 -4M3 52L59 -4M6.4 52L62.4 -4M9.8 52L65.8 -4M13.2 52L69.2 -4M16.6 52L72.6 -4M20 52L76 -4M23.4 52L79.4 -4M26.8 52L82.8 -4M30.2 52L86.2 -4M33.6 52L89.6 -4M37 52L93 -4" stroke-width="1" clip-path="url(#coe-c-item-bandage-1)"/><circle cx="19" cy="21" r="13"/><circle cx="19" cy="21" r="7" stroke-width="1.5"/><circle cx="19" cy="21" r="2.2" stroke-width="1.5"/><path d="M19 34H36L44 40L40 40.500L42 44L30 41H19" stroke-width="2.2"/><path d="M25 34.500V40.500M31 34.500V41" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-book_almanac" viewBox="0 0 48 48"><title>Almanaque do lavrador</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-4 2H52M-4 4.4H52M-4 6.8H52M-4 9.2H52M-4 11.6H52M-4 14H52M-4 16.4H52M-4 18.8H52M-4 21.2H52M-4 23.6H52M-4 26H52M-4 28.4H52M-4 30.8H52M-4 33.2H52M-4 35.6H52M-4 38H52M-4 40.4H52M-4 42.8H52M-4 45.2H52" stroke-width="1" clip-path="url(#coe-c-item-book_almanac-1)"/><path d="M11 4H39V38H11C9 38 8 39 8 40.500V7C8 5 9 4 11 4Z"/><path d="M39 38V44H11C9 44 8 42.500 8 40.500" stroke-width="2.2"/><path d="M11 41H39" stroke-width="1.5"/><path d="M15 4V38" stroke-width="2"/><path d="M19 8H35V34H19Z" stroke-width="1.5"/><circle cx="27" cy="19" r="4.5" stroke-width="2"/><path d="M27 11V12.500M20 19H21.500M32.500 19H34M22 14l1 1M32 14l-1 1" stroke-width="1.5"/><path d="M21 27C24 24 30 30 33 27" stroke-width="1.5"/><path d="M22 31C25 28 30 33 32 31" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-branding_iron" viewBox="0 0 48 48"><title>Ferro de marcar</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M42 6L22 26" stroke-width="3"/><path d="M38 4C42 1 47 6 44 10" stroke-width="2.2"/><path d="M-48 52L8 -4M-45.4 52L10.6 -4M-42.8 52L13.2 -4M-40.2 52L15.8 -4M-37.6 52L18.4 -4M-35 52L21 -4M-32.4 52L23.6 -4M-29.8 52L26.2 -4M-27.2 52L28.8 -4M-24.6 52L31.4 -4M-22 52L34 -4M-19.4 52L36.6 -4M-16.8 52L39.2 -4M-14.2 52L41.8 -4M-11.6 52L44.4 -4M-9 52L47 -4M-6.4 52L49.6 -4M-3.8 52L52.2 -4M-1.2 52L54.8 -4M1.4 52L57.4 -4M4 52L60 -4M6.6 52L62.6 -4M9.2 52L65.2 -4M11.8 52L67.8 -4M14.4 52L70.4 -4M17 52L73 -4M19.6 52L75.6 -4M22.2 52L78.2 -4M24.8 52L80.8 -4M27.4 52L83.4 -4M30 52L86 -4M32.6 52L88.6 -4M35.2 52L91.2 -4M37.8 52L93.8 -4" stroke-width="1" clip-path="url(#coe-c-item-branding_iron-1)"/><path d="M5 25H23V43H5Z" stroke-width="3"/><path d="M10 39V29L18 39V29" stroke-width="1.5"/><path d="M28 36C30 34 28 32 30 30M33 40C35 38 33 36 35 34" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-canned_beans" viewBox="0 0 48 48"><title>Feijão enlatado</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -4V52M4.4 -4V52M6.8 -4V52M9.2 -4V52M11.6 -4V52M14 -4V52M16.4 -4V52M18.8 -4V52M21.2 -4V52M23.6 -4V52M26 -4V52M28.4 -4V52M30.8 -4V52M33.2 -4V52M35.6 -4V52M38 -4V52M40.4 -4V52M42.8 -4V52M45.2 -4V52" stroke-width="1" clip-path="url(#coe-c-item-canned_beans-1)"/><path d="M10 11V39C10 42 16 44 24 44S38 42 38 39V11"/><ellipse cx="24" cy="11" rx="14" ry="5"/><path d="M16 11C18 9 30 9 32 11" stroke-width="1"/><path d="M10 18C14 21 34 21 38 18M10 34C14 37 34 37 38 34" stroke-width="1.5"/><path d="M19 25C22 22 29 23 29 28C29 32 25 33 24 30C23 28 21 30 19 29C17 28 17 26.500 19 25Z" fill="currentColor" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-certificate" viewBox="0 0 48 48"><title>Certidão</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9H38V36H8" stroke-width="2.4"/><path d="M8 9C3 9 3 15 8 15M38 36C43 36 43 30 38 30" stroke-width="2"/><path d="M8 9V36" stroke-width="2.4"/><path d="M14 15H32M16 20H30M14 25H26" stroke-width="1.5"/><path d="M25.5 32a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="currentColor" stroke-width="1.5"/><path d="M28.500 37L26 45L30 43L32 46L33.500 38.500M35.500 37L39 44L35 43" stroke-width="2"/><circle cx="32" cy="32" r="3.2" style="stroke:var(--coe-hud-paper,#e4d4ad)" stroke-width="1.3"/></g></symbol>
+<symbol id="coe-i-item-cloth" viewBox="0 0 48 48"><title>Pano</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14C16 8 26 18 41 11V34C28 42 18 30 7 38Z"/><path d="M13 16V33M20 17V33M27 18V35M34 16V34" stroke-width="1.4"/><path d="M7 25C18 20 28 30 41 22" stroke-width="1.4"/></g></symbol>
+<symbol id="coe-i-item-crate_small" viewBox="0 0 48 48"><title>Caixote</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-4 2H52M-4 4.6H52M-4 7.2H52M-4 9.8H52M-4 12.4H52M-4 15H52M-4 17.6H52M-4 20.2H52M-4 22.8H52M-4 25.4H52M-4 28H52M-4 30.6H52M-4 33.2H52M-4 35.8H52M-4 38.4H52M-4 41H52M-4 43.6H52" stroke-width="1" clip-path="url(#coe-c-item-crate_small-1)"/><path d="M5 14H34V42H5Z"/><path d="M5 14L14 8H43L34 14M43 8V34L34 42" stroke-width="2.2"/><path d="M5 20H34M5 36H34M10 14V42M29 14V42" stroke-width="1.5"/><path d="M10 36L29 20" stroke-width="2.2"/></g></symbol>
+<symbol id="coe-i-item-gold_bar" viewBox="0 0 48 48"><title>Barra de ouro</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.2 52L10.8 -4M-42.4 52L13.6 -4M-39.6 52L16.4 -4M-36.8 52L19.2 -4M-34 52L22 -4M-31.2 52L24.8 -4M-28.4 52L27.6 -4M-25.6 52L30.4 -4M-22.8 52L33.2 -4M-20 52L36 -4M-17.2 52L38.8 -4M-14.4 52L41.6 -4M-11.6 52L44.4 -4M-8.8 52L47.2 -4M-6 52L50 -4M-3.2 52L52.8 -4M-0.4 52L55.6 -4M2.4 52L58.4 -4M5.2 52L61.2 -4M8 52L64 -4M10.8 52L66.8 -4M13.6 52L69.6 -4M16.4 52L72.4 -4M19.2 52L75.2 -4M22 52L78 -4M24.8 52L80.8 -4M27.6 52L83.6 -4M30.4 52L86.4 -4M33.2 52L89.2 -4M36 52L92 -4M38.8 52L94.8 -4" stroke-width="1" clip-path="url(#coe-c-item-gold_bar-1)"/><path d="M2 -4V52M5.4 -4V52M8.8 -4V52M12.2 -4V52M15.6 -4V52M19 -4V52M22.4 -4V52M25.8 -4V52M29.2 -4V52M32.6 -4V52M36 -4V52M39.4 -4V52M42.8 -4V52" stroke-width="1" clip-path="url(#coe-c-item-gold_bar-2)"/><path d="M5 26H36L40 40H1Z"/><path d="M5 26L13 20H44L36 26" stroke-width="2.2"/><path d="M44 20L47 33L40 40" stroke-width="2.2"/><path d="M12 30H29V36H12Z" stroke-width="1.5"/><path d="M14 7V15M10 11H18M32 9V13M30 11H34M24 13v3" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-gold_nugget" viewBox="0 0 48 48"><title>Pepita de ouro</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.2 52L10.8 -4M-42.4 52L13.6 -4M-39.6 52L16.4 -4M-36.8 52L19.2 -4M-34 52L22 -4M-31.2 52L24.8 -4M-28.4 52L27.6 -4M-25.6 52L30.4 -4M-22.8 52L33.2 -4M-20 52L36 -4M-17.2 52L38.8 -4M-14.4 52L41.6 -4M-11.6 52L44.4 -4M-8.8 52L47.2 -4M-6 52L50 -4M-3.2 52L52.8 -4M-0.4 52L55.6 -4M2.4 52L58.4 -4M5.2 52L61.2 -4M8 52L64 -4M10.8 52L66.8 -4M13.6 52L69.6 -4M16.4 52L72.4 -4M19.2 52L75.2 -4M22 52L78 -4M24.8 52L80.8 -4M27.6 52L83.6 -4M30.4 52L86.4 -4M33.2 52L89.2 -4M36 52L92 -4M38.8 52L94.8 -4" stroke-width="1" clip-path="url(#coe-c-item-gold_nugget-1)"/><path d="M10 30L13 21L20 18L24 11L32 14L35 21L42 26L40 35L32 41L22 39L14 40Z"/><path d="M13 21L22 25L24 11M22 25L27 34L22 39M27 34L35 30L35 21" stroke-width="1.5"/><path d="M8 10V16M5 13H11M41 8V14M38 11H44M6 41h4" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-handcuffs" viewBox="0 0 48 48"><title>Algemas</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="29" r="9.5" stroke-width="3.2"/><circle cx="36" cy="29" r="9.5" stroke-width="3.2"/><path d="M6.5 29a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0Z" stroke-width="1.5"/><path d="M30.5 29a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0Z" stroke-width="1.5"/><path d="M9 15H15V21H9Z" fill="currentColor" stroke-width="1.5"/><path d="M33 15H39V21H33Z" fill="currentColor" stroke-width="1.5"/><ellipse cx="19.500" cy="13" rx="4.5" ry="3" stroke-width="2"/><ellipse cx="28.500" cy="13" rx="4.5" ry="3" stroke-width="2"/><path d="M23 13H25" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-herb_yarrow" viewBox="0 0 48 48"><title>Mil-folhas</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 45V18M24 32L13 20M24 34L36 19"/><path d="M13 20C7 18 6 12 8 9C13 10 16 14 13 20ZM36 19C42 17 43 11 41 8C36 9 33 13 36 19Z" stroke-width="2"/><circle cx="24" cy="12" r="3"/><circle cx="17" cy="11" r="2.4"/><circle cx="31" cy="11" r="2.4"/><circle cx="21" cy="5" r="2.2"/><circle cx="28" cy="5" r="2.2"/><path d="M18 40H30" stroke-width="4"/></g></symbol>
+<symbol id="coe-i-item-hoe" viewBox="0 0 48 48"><title>Enxada</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 45L35 9" stroke-width="3.4"/><path d="M12 45L17 37" stroke-width="1.5"/><path d="M-48 52L8 -4M-45.6 52L10.4 -4M-43.2 52L12.8 -4M-40.8 52L15.2 -4M-38.4 52L17.6 -4M-36 52L20 -4M-33.6 52L22.4 -4M-31.2 52L24.8 -4M-28.8 52L27.2 -4M-26.4 52L29.6 -4M-24 52L32 -4M-21.6 52L34.4 -4M-19.2 52L36.8 -4M-16.8 52L39.2 -4M-14.4 52L41.6 -4M-12 52L44 -4M-9.6 52L46.4 -4M-7.2 52L48.8 -4M-4.8 52L51.2 -4M-2.4 52L53.6 -4M0 52L56 -4M2.4 52L58.4 -4M4.8 52L60.8 -4M7.2 52L63.2 -4M9.6 52L65.6 -4M12 52L68 -4M14.4 52L70.4 -4M16.8 52L72.8 -4M19.2 52L75.2 -4M21.6 52L77.6 -4M24 52L80 -4M26.4 52L82.4 -4M28.8 52L84.8 -4M31.2 52L87.2 -4M33.6 52L89.6 -4M36 52L92 -4M38.4 52L94.4 -4" stroke-width="1" clip-path="url(#coe-c-item-hoe-1)"/><path d="M39 6L14 7L9 22L14 24L34 13Z"/><path d="M13 10L11.500 21" stroke-width="1.5"/><path d="M32 9.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z" fill="currentColor" stroke-width="1"/><path d="M22 45H40M28 41H36" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-inkwell" viewBox="0 0 48 48"><title>Tinteiro e pena</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.8 52L10.2 -4M-43.6 52L12.4 -4M-41.4 52L14.6 -4M-39.2 52L16.8 -4M-37 52L19 -4M-34.8 52L21.2 -4M-32.6 52L23.4 -4M-30.4 52L25.6 -4M-28.2 52L27.8 -4M-26 52L30 -4M-23.8 52L32.2 -4M-21.6 52L34.4 -4M-19.4 52L36.6 -4M-17.2 52L38.8 -4M-15 52L41 -4M-12.8 52L43.2 -4M-10.6 52L45.4 -4M-8.4 52L47.6 -4M-6.2 52L49.8 -4M-4 52L52 -4M-1.8 52L54.2 -4M0.4 52L56.4 -4M2.6 52L58.6 -4M4.8 52L60.8 -4M7 52L63 -4M9.2 52L65.2 -4M11.4 52L67.4 -4M13.6 52L69.6 -4M15.8 52L71.8 -4M18 52L74 -4M20.2 52L76.2 -4M22.4 52L78.4 -4M24.6 52L80.6 -4M26.8 52L82.8 -4M29 52L85 -4M31.2 52L87.2 -4M33.4 52L89.4 -4M35.6 52L91.6 -4M37.8 52L93.8 -4" stroke-width="1" clip-path="url(#coe-c-item-inkwell-1)"/><path d="M9 43L6 32C6 29 9 28 11 28H25C27 28 30 29 30 32L27 43Z"/><path d="M12 28V23H24V28" stroke-width="2.2"/><path d="M9 35H27" stroke-width="1.5"/><path d="M18 23C22 13 31 5 45 3C43 14 35 21 22 22" stroke-width="2"/><path d="M18 25C24 18 32 11 41 6M27 16L33 17M31 12L37 13M24 19L28 20" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-journal_sheet" viewBox="0 0 48 48"><title>Folha desenhada</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7H35L41 13V42H7Z"/><path d="M35 7V13H41" stroke-width="1.5"/><path d="M13 37C19 36 15 29 22 28S31 28 29 22S32 17 35 18" stroke-width="1.8" stroke-dasharray="3 2.6"/><path d="M15 14V24M15 20L11 17M15 21L19 17" stroke-width="1.4"/><circle cx="15" cy="12.500" r="2" stroke-width="1.4"/><path d="M31 32L36 37M36 32L31 37" stroke-width="2"/></g></symbol>
+<symbol id="coe-i-item-lasso" viewBox="0 0 48 48"><title>Laço</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="18" rx="16" ry="13" transform="rotate(-18 20 18)"/><ellipse cx="20" cy="18" rx="12.5" ry="9.5" stroke-width="1" transform="rotate(-18 20 18)"/><path d="M31 24L36 26L33 31L29 28Z" fill="currentColor" stroke-width="1.5"/><path d="M33 29C38 36 30 38 34 44C36 46 42 45 44 40" stroke-width="2.8"/></g></symbol>
+<symbol id="coe-i-item-letter" viewBox="0 0 48 48"><title>Bilhete</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-46 52L10 -4M-44 52L12 -4M-42 52L14 -4M-40 52L16 -4M-38 52L18 -4M-36 52L20 -4M-34 52L22 -4M-32 52L24 -4M-30 52L26 -4M-28 52L28 -4M-26 52L30 -4M-24 52L32 -4M-22 52L34 -4M-20 52L36 -4M-18 52L38 -4M-16 52L40 -4M-14 52L42 -4M-12 52L44 -4M-10 52L46 -4M-8 52L48 -4M-6 52L50 -4M-4 52L52 -4M-2 52L54 -4M0 52L56 -4M2 52L58 -4M4 52L60 -4M6 52L62 -4M8 52L64 -4M10 52L66 -4M12 52L68 -4M14 52L70 -4M16 52L72 -4M18 52L74 -4M20 52L76 -4M22 52L78 -4M24 52L80 -4M26 52L82 -4M28 52L84 -4M30 52L86 -4M32 52L88 -4M34 52L90 -4M36 52L92 -4M38 52L94 -4M40 52L96 -4" stroke-width="1" clip-path="url(#coe-c-item-letter-1)"/><path d="M8 9H30L40 19V39H8Z"/><path d="M30 9V19H40" stroke-width="1.5"/><path d="M13 17H24M13 22H27M13 27H34M13 32H29" stroke-width="1.5"/><path d="M16 9V39" stroke-width="1"/><path d="M16 39L12 45M16 39L20 45" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-lockpick" viewBox="0 0 48 48"><title>Gazua</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40L34 14C36 12 36 9 39 8C42 7 43 10 41 11" stroke-width="2.4"/><path d="M13 43L40 16" stroke-width="2.4"/><path d="M40 16L40 22L44 22" stroke-width="2.4"/><path d="M-48 52L8 -4M-45.8 52L10.2 -4M-43.6 52L12.4 -4M-41.4 52L14.6 -4M-39.2 52L16.8 -4M-37 52L19 -4M-34.8 52L21.2 -4M-32.6 52L23.4 -4M-30.4 52L25.6 -4M-28.2 52L27.8 -4M-26 52L30 -4M-23.8 52L32.2 -4M-21.6 52L34.4 -4M-19.4 52L36.6 -4M-17.2 52L38.8 -4M-15 52L41 -4M-12.8 52L43.2 -4M-10.6 52L45.4 -4M-8.4 52L47.6 -4M-6.2 52L49.8 -4M-4 52L52 -4M-1.8 52L54.2 -4M0.4 52L56.4 -4M2.6 52L58.6 -4M4.8 52L60.8 -4M7 52L63 -4M9.2 52L65.2 -4M11.4 52L67.4 -4M13.6 52L69.6 -4M15.8 52L71.8 -4M18 52L74 -4M20.2 52L76.2 -4M22.4 52L78.4 -4M24.6 52L80.6 -4M26.8 52L82.8 -4M29 52L85 -4M31.2 52L87.2 -4M33.4 52L89.4 -4M35.6 52L91.6 -4M37.8 52L93.8 -4" stroke-width="1" clip-path="url(#coe-c-item-lockpick-1)"/><path d="M4 39L9 34L17 42L12 47Z" stroke-width="2.2"/><circle cx="34" cy="36" r="7" stroke-width="1.5"/><path d="M34 29V26M37 31L40 29" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-medicine" viewBox="0 0 48 48"><title>Remédio de curral</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(45 24 24)"><path d="M-4 2H52M-4 4.4H52M-4 6.8H52M-4 9.2H52M-4 11.6H52M-4 14H52M-4 16.4H52M-4 18.8H52M-4 21.2H52M-4 23.6H52M-4 26H52M-4 28.4H52M-4 30.8H52M-4 33.2H52M-4 35.6H52M-4 38H52M-4 40.4H52M-4 42.8H52M-4 45.2H52" stroke-width="1" clip-path="url(#coe-c-item-medicine-1)"/><path d="M18 13H30V36H18Z"/><path d="M18 18H23M18 23H23M18 28H23" stroke-width="1.5"/><path d="M20 36V39H28V36" stroke-width="2"/><path d="M24 39V47" stroke-width="1.5"/><path d="M24 13V6" stroke-width="2.2"/><path d="M17 5H31" stroke-width="3"/><path d="M14 14H34" stroke-width="2.2"/></g></g></symbol>
+<symbol id="coe-i-item-notebook" viewBox="0 0 48 48"><title>Caderno</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-46 52L10 -4M-44 52L12 -4M-42 52L14 -4M-40 52L16 -4M-38 52L18 -4M-36 52L20 -4M-34 52L22 -4M-32 52L24 -4M-30 52L26 -4M-28 52L28 -4M-26 52L30 -4M-24 52L32 -4M-22 52L34 -4M-20 52L36 -4M-18 52L38 -4M-16 52L40 -4M-14 52L42 -4M-12 52L44 -4M-10 52L46 -4M-8 52L48 -4M-6 52L50 -4M-4 52L52 -4M-2 52L54 -4M0 52L56 -4M2 52L58 -4M4 52L60 -4M6 52L62 -4M8 52L64 -4M10 52L66 -4M12 52L68 -4M14 52L70 -4M16 52L72 -4M18 52L74 -4M20 52L76 -4M22 52L78 -4M24 52L80 -4M26 52L82 -4M28 52L84 -4M30 52L86 -4M32 52L88 -4M34 52L90 -4M36 52L92 -4M38 52L94 -4M40 52L96 -4" stroke-width="1" clip-path="url(#coe-c-item-notebook-1)"/><path d="M11 4H35C36.500 4 37 5 37 6V40C37 41 36.500 42 35 42H11C9.500 42 8 41 8 39V7C8 5 9.500 4 11 4Z"/><path d="M15 4V42" stroke-width="2"/><path d="M11 42C9 42 9 45 12 45H35V42" stroke-width="2"/><path d="M28 3.5H32.5V42.5H28Z" fill="currentColor" stroke-width="1"/><path d="M19 12H25V22H19Z" stroke-width="1.5"/><path d="M41 9V37L43 42L45 37V9Z" stroke-width="1.8"/><path d="M41 13H45" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-pelt_deer" viewBox="0 0 48 48"><title>Couro de veado</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C22 7 26 7 28 4L30 10C33 12 37 11 42 6L45 11C39 15 37 18 37 22C37 27 40 30 45 33L41 39C36 35 32 35 29 37L27 44L24 41L21 44L19 37C16 35 12 35 7 39L3 33C8 30 11 27 11 22C11 18 9 15 3 11L6 6C11 11 15 12 18 10Z" stroke-width="2.2"/><path d="M24 31V24M24 25C19 25 17 21 17 16M24 25C29 25 31 21 31 16M17.5 20L14.5 18.5M30.5 20L33.5 18.5M20 24L20 18.5M28 24L28 18.5" stroke-width="1.8"/></g></symbol>
+<symbol id="coe-i-item-rope" viewBox="0 0 48 48"><title>Corda</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="22" cy="24" rx="17" ry="14" stroke-width="2.6"/><ellipse cx="23" cy="24" rx="12" ry="9.5" stroke-width="2.2"/><ellipse cx="24" cy="24" rx="7" ry="5" stroke-width="2"/><path d="M7 17L11 20M6 30L11 28M15 36L17 32M30 37L29 33M37 18L33 19M24 10V14.500" stroke-width="1"/><path d="M31 24C40 26 37 36 44 43" stroke-width="2.6"/><path d="M42 44L40 47M44 44L45 47" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-telegram" viewBox="0 0 48 48"><title>Telegrama</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10H44V40H4Z"/><path d="M4 18H44" stroke-width="1.5"/><path d="M27 10.500L20 15H24L21 18.500L29 13H25Z" fill="currentColor" stroke="none"/><path d="M8 14H16M33 14H40" stroke-width="1.5"/><path d="M8 22H22V26H8Z" fill="currentColor" stroke-width="1"/><path d="M26 22H40V26H26Z" fill="currentColor" stroke-width="1"/><path d="M8 30H30V34H8Z" fill="currentColor" stroke-width="1"/><path d="M34 30H40V34H34Z" fill="currentColor" stroke-width="1"/></g></symbol>
+<symbol id="coe-i-item-territory_map" viewBox="0 0 48 48"><title>Mapa do território</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-44.6 52L11.4 -4M-41.2 52L14.8 -4M-37.8 52L18.2 -4M-34.4 52L21.6 -4M-31 52L25 -4M-27.6 52L28.4 -4M-24.2 52L31.8 -4M-20.8 52L35.2 -4M-17.4 52L38.6 -4M-14 52L42 -4M-10.6 52L45.4 -4M-7.2 52L48.8 -4M-3.8 52L52.2 -4M-0.4 52L55.6 -4M3 52L59 -4M6.4 52L62.4 -4M9.8 52L65.8 -4M13.2 52L69.2 -4M16.6 52L72.6 -4M20 52L76 -4M23.4 52L79.4 -4M26.8 52L82.8 -4M30.2 52L86.2 -4M33.6 52L89.6 -4M37 52L93 -4" stroke-width="1" clip-path="url(#coe-c-item-territory_map-1)"/><path d="M4 12L17 8L31 13L44 9V36L31 40L17 35L4 39Z"/><path d="M17 8V35M31 13V40" stroke-width="1.5"/><path d="M8 32C12 24 20 30 24 23S33 22 36 17" stroke-width="1.5"/><path d="M9 17l3 5h-6z" fill="currentColor" stroke-width="1"/><path d="M34 27l5 5M39 27l-5 5" stroke-width="2.2"/><circle cx="36" cy="17" r="1.8" fill="currentColor" stroke="none"/></g></symbol>
+<symbol id="coe-i-item-tonic" viewBox="0 0 48 48"><title>Tônico</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.6 52L10.4 -4M-43.2 52L12.8 -4M-40.8 52L15.2 -4M-38.4 52L17.6 -4M-36 52L20 -4M-33.6 52L22.4 -4M-31.2 52L24.8 -4M-28.8 52L27.2 -4M-26.4 52L29.6 -4M-24 52L32 -4M-21.6 52L34.4 -4M-19.2 52L36.8 -4M-16.8 52L39.2 -4M-14.4 52L41.6 -4M-12 52L44 -4M-9.6 52L46.4 -4M-7.2 52L48.8 -4M-4.8 52L51.2 -4M-2.4 52L53.6 -4M0 52L56 -4M2.4 52L58.4 -4M4.8 52L60.8 -4M7.2 52L63.2 -4M9.6 52L65.6 -4M12 52L68 -4M14.4 52L70.4 -4M16.8 52L72.8 -4M19.2 52L75.2 -4M21.6 52L77.6 -4M24 52L80 -4M26.4 52L82.4 -4M28.8 52L84.8 -4M31.2 52L87.2 -4M33.6 52L89.6 -4M36 52L92 -4M38.4 52L94.4 -4" stroke-width="1" clip-path="url(#coe-c-item-tonic-1)"/><path d="M20 13H28V17C36 19 39 25 39 31C39 39 33 44 24 44S9 39 9 31C9 25 12 19 20 17Z"/><path d="M19 13H29V8H19Z" stroke-width="2.2"/><path d="M21 8V4H27V8" stroke-width="1.5"/><path d="M24 23L26.200 28.500L32 29L27.500 32.800L29 38.500L24 35.300L19 38.500L20.500 32.800L16 29L21.800 28.500Z" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-train_ticket" viewBox="0 0 48 48"><title>Bilhete de trem</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13H45V20C40 20 40 28 45 28V35H3V28C8 28 8 20 3 20Z"/><path d="M33 14V34" stroke-width="1.5"/><path d="M12 21H17V23H22V20H25V28H12Z" fill="currentColor" stroke-width="1"/><path d="M13 21V18H15.500V21" stroke-width="1.5"/><circle cx="15" cy="30" r="2" stroke-width="1.5"/><circle cx="22" cy="30" r="2" stroke-width="1.5"/><path d="M10 32.500H28" stroke-width="1.5"/><path d="M36.500 19H41M36.500 24H41M36.500 29H41" stroke-width="1.5"/><path d="M18 15h2M23 16h3" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-item-vet_kit" viewBox="0 0 48 48"><title>Maleta de veterinário</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 52L8 -4M-45.2 52L10.8 -4M-42.4 52L13.6 -4M-39.6 52L16.4 -4M-36.8 52L19.2 -4M-34 52L22 -4M-31.2 52L24.8 -4M-28.4 52L27.6 -4M-25.6 52L30.4 -4M-22.8 52L33.2 -4M-20 52L36 -4M-17.2 52L38.8 -4M-14.4 52L41.6 -4M-11.6 52L44.4 -4M-8.8 52L47.2 -4M-6 52L50 -4M-3.2 52L52.8 -4M-0.4 52L55.6 -4M2.4 52L58.4 -4M5.2 52L61.2 -4M8 52L64 -4M10.8 52L66.8 -4M13.6 52L69.6 -4M16.4 52L72.4 -4M19.2 52L75.2 -4M22 52L78 -4M24.8 52L80.8 -4M27.6 52L83.6 -4M30.4 52L86.4 -4M33.2 52L89.2 -4M36 52L92 -4M38.8 52L94.8 -4" stroke-width="1" clip-path="url(#coe-c-item-vet_kit-1)"/><path d="M4 42V30C4 23 9 19 16 19H32C39 19 44 23 44 30V42Z"/><path d="M17 19V13C17 9 31 9 31 13V19" stroke-width="2.2"/><path d="M4 28H44" stroke-width="1.5"/><path d="M21 25H27V31H21Z" stroke-width="1.5"/><circle cx="24" cy="36" r="6" stroke-width="1.5"/><path d="M20.500 36H27.500M24 32.500V39.500" stroke-width="2.6"/></g></symbol>
+<symbol id="coe-i-place-bank" viewBox="0 0 48 48"><title>banco</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17L24 6L43 17Z" stroke-width="2"/><path d="M7 17V20.5H41V17" stroke-width="1.5"/><path d="M10 20.5V36M13.6 20.5V36" stroke-width="1.6"/><path d="M12.3 22V34.5" stroke-width="1"/><path d="M18.6 20.5V36M22.2 20.5V36" stroke-width="1.6"/><path d="M20.9 22V34.5" stroke-width="1"/><path d="M27 20.5V36M30.6 20.5V36" stroke-width="1.6"/><path d="M29.3 22V34.5" stroke-width="1"/><path d="M35.4 20.5V36M39 20.5V36" stroke-width="1.6"/><path d="M37.7 22V34.5" stroke-width="1"/><path d="M6 36H42V39.5H6Z" stroke-width="2"/><path d="M4 39.5H44V43H4" stroke-width="2"/><circle cx="24" cy="12.6" r="1.6" fill="currentColor" stroke="none"/></g></symbol>
+<symbol id="coe-i-place-clinic" viewBox="0 0 48 48"><title>consultório</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M81.7 -17.3L-17.3 81.7M83.5 -15.5L-15.5 83.5M85.3 -13.6L-13.6 85.3M87.2 -11.8L-11.8 87.2M89 -10L-10 89" stroke-width="1.2" clip-path="url(#coe-c-place-clinic-1)"/><path d="M85.6 -13.4L90.5 -8.5M83.7 -11.6L88.7 -6.6M81.9 -9.8L86.8 -4.8M80 -7.9L85 -3M78.2 -6.1L83.2 -1.1M76.4 -4.2L81.3 0.7M74.5 -2.4L79.5 2.5M72.7 -0.6L77.6 4.4M70.9 1.3L75.8 6.2M69 3.1L74 8.1M67.2 4.9L72.1 9.9M65.3 6.8L70.3 11.7M63.5 8.6L68.4 13.6M61.7 10.5L66.6 15.4M59.8 12.3L64.8 17.3M58 14.1L62.9 19.1M56.1 16L61.1 20.9M54.3 17.8L59.3 22.8M52.5 19.7L57.4 24.6M50.6 21.5L55.6 26.4M48.8 23.3L53.7 28.3M47 25.2L51.9 30.1M45.1 27L50.1 32M43.3 28.8L48.2 33.8M41.4 30.7L46.4 35.6M39.6 32.5L44.5 37.5M37.8 34.4L42.7 39.3M35.9 36.2L40.9 41.2M34.1 38L39 43M32.2 39.9L37.2 44.8M30.4 41.7L35.4 46.7M28.6 43.6L33.5 48.5M26.7 45.4L31.7 50.3M24.9 47.2L29.8 52.2M23.1 49.1L28 54M21.2 50.9L26.2 55.9M19.4 52.8L24.3 57.7M17.5 54.6L22.5 59.5M15.7 56.4L20.6 61.4M13.9 58.3L18.8 63.2M12 60.1L17 65.1M10.2 61.9L15.1 66.9M8.3 63.8L13.3 68.7M6.5 65.6L11.5 70.6M4.7 67.5L9.6 72.4M2.8 69.3L7.8 74.2M1 71.1L5.9 76.1M-0.8 73L4.1 77.9M-2.7 74.8L2.3 79.8M-4.5 76.7L0.4 81.6M-6.4 78.5L-1.4 83.4M-8.2 80.3L-3.3 85.3M-10 82.2L-5.1 87.1M-11.9 84L-6.9 89" stroke-width="1" clip-path="url(#coe-c-place-clinic-2)"/><path d="M6 21C6 19 8 18 10 18H38C40 18 42 19 42 21V37C42 38.5 41 39.5 39.5 39.5H8.5C7 39.5 6 38.5 6 37Z"/><path d="M9.5 18C10.5 14 14 13 24 13C34 13 37.5 14 38.5 18" stroke-width="2"/><path d="M19 13C19 7.5 29 7.5 29 13" stroke-width="2"/><path d="M24 23.5V34.5M18.5 29H29.5" stroke-width="3"/></g></symbol>
+<symbol id="coe-i-place-sheriff" viewBox="0 0 48 48"><title>xerife</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M25.5 -70L25.5 70M27.9 -70L27.9 70M30.3 -70L30.3 70M32.7 -70L32.7 70M35.1 -70L35.1 70M37.5 -70L37.5 70M39.9 -70L39.9 70" stroke-width="1.2" clip-path="url(#coe-c-place-sheriff-1)"/><path d="M24 8.5L28.2 19.2L39.7 19.9L30.8 27.2L33.7 38.3L24 32.2L14.3 38.3L17.2 27.2L8.3 19.9L19.8 19.2Z" stroke-width="2"/><circle cx="24" cy="8.5" r="2" fill="currentColor" stroke="none"/><circle cx="39.7" cy="19.9" r="2" fill="currentColor" stroke="none"/><circle cx="33.7" cy="38.3" r="2" fill="currentColor" stroke="none"/><circle cx="14.3" cy="38.3" r="2" fill="currentColor" stroke="none"/><circle cx="8.3" cy="19.9" r="2" fill="currentColor" stroke="none"/><circle cx="24" cy="25" r="3.4" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-place-station" viewBox="0 0 48 48"><title>estação</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M73.5 -25.5L-25.5 73.5M75.2 -23.8L-23.8 75.2M76.9 -22.1L-22.1 76.9M78.6 -20.4L-20.4 78.6M80.3 -18.7L-18.7 80.3M82 -17L-17 82" stroke-width="1.2" clip-path="url(#coe-c-place-station-1)"/><path d="M76.9 -22.1L83.4 -15.6M75.2 -20.4L81.7 -13.9M73.5 -18.7L80 -12.2M71.8 -17L78.3 -10.5M70.1 -15.3L76.7 -8.8M68.4 -13.6L75 -7.1M66.8 -11.9L73.3 -5.4M65.1 -10.2L71.6 -3.7M63.4 -8.5L69.9 -2M61.7 -6.8L68.2 -0.3M60 -5.1L66.5 1.4M58.3 -3.4L64.8 3.1M56.6 -1.7L63.1 4.8M54.9 0L61.4 6.5M53.2 1.7L59.7 8.2M51.5 3.4L58 9.9M49.8 5.1L56.3 11.6M48.1 6.8L54.6 13.3M46.4 8.5L52.9 15M44.7 10.2L51.2 16.7M43 11.9L49.5 18.4M41.3 13.6L47.8 20.1M39.6 15.3L46.1 21.8M37.9 17L44.4 23.5M36.2 18.7L42.7 25.2M34.5 20.4L41 26.9M32.8 22.1L39.3 28.6M31.1 23.8L37.6 30.3M29.4 25.5L35.9 32M27.7 27.2L34.2 33.7M26 28.8L32.5 35.4M24.3 30.5L30.8 37.1M22.6 32.2L29.1 38.7M20.9 33.9L27.4 40.4M19.2 35.6L25.7 42.1M17.5 37.3L24 43.8M15.8 39L22.3 45.5M14.1 40.7L20.6 47.2M12.4 42.4L19 48.9M10.7 44.1L17.3 50.6M9.1 45.8L15.6 52.3M7.4 47.5L13.9 54M5.7 49.2L12.2 55.7M4 50.9L10.5 57.4M2.3 52.6L8.8 59.1M0.6 54.3L7.1 60.8M-1.1 56L5.4 62.5M-2.8 57.7L3.7 64.2M-4.5 59.4L2 65.9M-6.2 61.1L0.3 67.6M-7.9 62.8L-1.4 69.3M-9.6 64.5L-3.1 71M-11.3 66.2L-4.8 72.7M-13 67.9L-6.5 74.4M-14.7 69.6L-8.2 76.1M-16.4 71.3L-9.9 77.8M-18.1 73L-11.6 79.5M-19.8 74.7L-13.3 81.2M-21.5 76.4L-15 82.9" stroke-width="1" clip-path="url(#coe-c-place-station-2)"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="5.6" stroke-width="1.5"/><circle cx="24" cy="24" r="1.3" fill="currentColor" stroke="none"/><path d="M20 14.8V7.5H28V14.8"/><path d="M17.5 7H30.5" stroke-width="2.8"/><path d="M9 34H39V38H9Z" stroke-width="2"/><path d="M11 38L24 45L37 38M24 45L17.5 38M24 45V38M24 45L30.5 38" stroke-width="1.5"/><path d="M14 24H9V34M34 24H39V34" stroke-width="1.5"/></g></symbol>
+<symbol id="coe-i-place-store" viewBox="0 0 48 48"><title>armazém</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7C17.4 16 17.4 32 19 41M29 7C30.6 16 30.6 32 29 41M24 7V41" stroke-width="1"/><path d="M70 13L-70 13M70 16.5L-70 16.5" stroke-width="1.6" clip-path="url(#coe-c-place-store-1)"/><path d="M70 31.5L-70 31.5M70 35L-70 35" stroke-width="1.6" clip-path="url(#coe-c-place-store-2)"/><path d="M13 7H35C39.5 14 39.5 34 35 41H13C8.5 34 8.5 14 13 7Z"/></g></symbol>
+<symbol id="coe-i-star" viewBox="0 0 48 48"><title>caprichado</title><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3L29.6 18L45.6 18.7L33 28.7L37.4 44.2L24 35.3L10.6 44.2L15 28.7L2.4 18.7L18.4 18Z" fill="currentColor" stroke-width="1.5"/></g></symbol>
+</svg>
+
+</body>
+</html>

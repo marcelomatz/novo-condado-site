@@ -610,6 +610,27 @@ a.coe-act { display: inline-block; text-decoration: none; }
 .gz--vidas:has(#f-abertas:checked) .gz-cartao--em_breve, .gz--vidas:has(#f-abertas:checked) .gz-familia.sem-aberta { display: none; }
 .gz--vidas:has(#f-depois:checked) .gz-cartao--aberta, .gz--vidas:has(#f-depois:checked) .gz-familia.sem-depois { display: none; }
 
+.gz--habilidades .gz-edital { margin-top: 12px; }
+@media (min-width: 901px) { .gz-edital--seis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gz-tabela--marcos th, .gz-tabela--marcos td, .gz-tabela--obras td, .gz-tabela--edicoes th, .gz-tabela--edicoes td { vertical-align: baseline; }
+.gz-indice-arvores ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; list-style: none; }
+.gz-arvores { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 14px 18px; }
+.gz-arvore { min-width: 0; padding: 12px 14px; border: 1px dashed var(--coe-border-ink); scroll-margin-top: 12px; }
+.gz-arvore:target { border: 3px solid var(--coe-ink-red); }
+.gz-arvore__topo { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.gz-arvore__topo > .coe-icon { flex: none; width: 36px; height: 36px; color: var(--coe-hud-ink-warn); }
+.gz-arvore__topo h4 { flex: 1; min-width: 0; margin: 0; font-weight: 400; font-family: var(--coe-font-display); font-size: 19px; line-height: 1.15; }
+.gz-arvore dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 3px 10px; margin: 0; font-size: 16px; line-height: 1.25; }
+.gz-arvore dt { font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; color: var(--coe-ink-secondary); }
+.gz-arvore dd { margin: 0; }
+.gz-arvore dl .gz-arvore__depois { padding-top: 4px; border-top: 1px dotted var(--coe-border-ink); font-style: italic; }
+.gz-arvore .gz-miudo { margin: 8px 0 0; font-size: 15px; }
+.gz-vida-arvores .coe-btn { display: inline-block; margin: 0 4px 6px 0; text-decoration: none; }
+.gz-vida-arvores .gz-titulinho .gz-selo { font-family: var(--coe-font-caps); font-size: 15px; }
+.gz-gravura--prensa { max-width: 440px; }
+.gz-fichas--casas { margin-bottom: 12px; }
+.gz-tabela--edicoes { margin-bottom: 18px; }
+
 @media (max-width: 1240px) {
 	.gz-capa { grid-template-columns: 270px minmax(0, 1fr); }
 	.gz-capa__materia { border-right: 0; padding-right: 0; }
@@ -670,6 +691,9 @@ a.coe-act { display: inline-block; text-decoration: none; }
 	.gz-tabela--fichas td { padding: 0; border: 0; font-size: 16px; }
 	.gz-tabela--fichas td::before { content: attr(data-rotulo); display: block; font-family: var(--coe-font-caps); font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em; font-size: 13px; color: var(--coe-ink-secondary); }
 	.gz-tabela--fichas td.gz-estacoes { grid-column: 1 / -1; padding-top: 2px; }
+	.gz-tabela--marcos.gz-tabela--fichas tr, .gz-tabela--obras.gz-tabela--fichas tr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 12px; }
+	.gz-tabela--marcos td.gz-marcos__passar { grid-column: 1 / -1; }
+	.gz-tabela--edicoes.gz-tabela--fichas tr { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 	.gz-tabela--companhias.gz-tabela--fichas tr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 12px; }
 	
 	.gz-lugares--cidades { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 10px; }
