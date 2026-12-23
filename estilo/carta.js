@@ -66,6 +66,12 @@
 		}
 		if (l.predios.length) partes.push(el('p', 'gz-miudo', 'De pé, ainda sem quem atenda: ' + l.predios.join(', ') + '.'))
 		partes.push(bloco('Vidas ligadas ao lugar', vidas, 'Nenhuma anunciada por ora.'))
+		const ano = D.terras[l.terra].map((q) => el('li', 'gz-ano', icone(q.icone), el('div', '', el('b', '', q.estacao), el('span', '', q.tempo), el('span', '', 'pasto ' + q.pasto + ' · cria ' + q.cria))))
+		const tempo = bloco('O ano em ' + l.territorio, ano)
+		const mais = el('a', '', 'Clima e estações')
+		mais.href = 'clima.html#ver-' + l.terra
+		tempo.append(el('p', 'gz-miudo', 'Pasto e cria: em breve. Ver ', mais, '.'))
+		partes.push(tempo)
 		if (vida) partes.push(botao('Voltar à ficha: ' + D.carreiras[vida].nome, () => { lugar = ''; aplicar() }))
 		return partes.filter(Boolean)
 	}

@@ -13,7 +13,7 @@
 </head>
 <body class="gz gz--condado">
 <a class="gz-pular" href="#conteudo">Ir ao texto</a>
-<nav class="gz-barra coe-iron" aria-label="Cadernos"><ul><li><a href="index.html">Capa</a></li><li><a href="o-condado.html" aria-current="page">O Condado</a></li><li><a href="a-carta.html">A Carta</a></li><li><a href="vidas/index.html">Vidas</a></li><li><a href="servico-publico.html">Serviço Público</a></li><li><a href="artesanatos.html">Artesanatos</a></li><li><a href="caca-e-acampamento.html">Caça e Acampamento</a></li><li><a href="caderno.html">Caderno de Bolso</a></li><li><a href="ficha.html">A Ficha</a></li><li><a href="povos-e-caravanas.html">Povos e Caravanas</a></li><li><a href="aguas-e-guarma.html">Águas e Guarma</a></li><li><a href="a-chegada.html">A Chegada</a></li><li><a href="precos.html">Preços da praça</a></li><li><a href="como-entrar.html">Como entrar</a></li></ul></nav><script>(function(){function t(){var a=document.querySelector('.gz-barra [aria-current="page"]');if(a){var u=a.closest('ul');u.scrollLeft+=a.getBoundingClientRect().left-u.getBoundingClientRect().left-24}}t();addEventListener('load',t)})()</script>
+<nav class="gz-barra coe-iron" aria-label="Cadernos"><ul class="gz-barra__cadernos"><li><a href="index.html">Capa</a></li><li><a href="o-condado.html" aria-current="true">A Terra</a></li><li><a href="vidas/index.html">Vidas</a></li><li><a href="tudo-se-fabrica.html">Ofícios</a></li><li><a href="negocios.html">Negócios</a></li><li><a href="como-entrar.html">Entrar</a></li></ul><ul class="gz-barra__folhas" aria-label="Folhas de A Terra"><li><a href="o-condado.html" aria-current="page">O Condado</a></li><li><a href="a-carta.html">A Carta</a></li><li><a href="clima.html">Clima e estações</a></li><li><a href="povos-e-caravanas.html">Povos e Caravanas</a></li><li><a href="aguas-e-guarma.html">Águas e Guarma</a></li></ul></nav><script>(function(){function t(){document.querySelectorAll('.gz-barra ul').forEach(function(u){u.classList.remove('corre');if(u.scrollWidth>u.clientWidth+1)u.classList.add('corre');var a=u.querySelector('[aria-current]');if(a){var r=a.getBoundingClientRect(),q=u.getBoundingClientRect();if(r.left<q.left||r.right>q.right-40)u.scrollLeft+=r.left-q.left-(q.width-r.width)/2}})}t();addEventListener('load',t);addEventListener('resize',t)})()</script>
 <main id="conteudo" class="gz-folha coe-paper" tabindex="-1">
 
 
@@ -43,7 +43,7 @@
 	<div class="coe-placecard"><div class="coe-placecard__kind">madeira, pradaria e lei</div><div class="coe-placecard__name">West Elizabeth</div><div class="coe-placecard__region">governo próprio</div></div>
 	<h3 id="terra-westelizabeth" class="gz-oculto">West Elizabeth</h3>
 	<p>Do lago de Blackwater às grandes árvores de Tall Trees: ruas calçadas, lei bem paga e pasto de rancho.</p>
-	<p class="gz-miudo">Da terra: madeira, peles, peixe do lago, cavalos de Big Valley e pasto das Great Plains.</p>
+	<p class="gz-miudo">Da terra: madeira, peles, peixe do lago, cavalos de Big Valley e pasto das Great Plains. <a href="clima.html#ver-westelizabeth">O ano desta terra</a>.</p>
 	<dl class="gz-povoados">
 		<dt><a href="a-carta.html#lugar=blackwater">Blackwater</a> <span>cidade</span></dt><dd>Armazém geral, banco, correio, estação, consultório e cama de hotel.</dd>
 		<dt><a href="a-carta.html#lugar=strawberry">Strawberry</a> <span>cidade</span></dt><dd>Banco, correio, consultório, cama de hotel e trem em Riggs.</dd>
@@ -56,7 +56,7 @@
 	<div class="coe-placecard"><div class="coe-placecard__kind">a montanha</div><div class="coe-placecard__name">Ambarino</div><div class="coe-placecard__region">terras do Governo do Território</div></div>
 	<h3 id="terra-ambarino" class="gz-oculto">Ambarino</h3>
 	<p>Neve, caça e minas fechadas. Não há cidade nem estação: quem sobe leva o que vai precisar.</p>
-	<p class="gz-miudo">Da terra: a melhor pele do território e o minério que ficou nas minas de Colter.</p>
+	<p class="gz-miudo">Da terra: a melhor pele do território e o minério que ficou nas minas de Colter. <a href="clima.html#ver-ambarino">O ano desta terra</a>.</p>
 	<dl class="gz-povoados">
 		<dt><a href="a-carta.html#lugar=colter">Colter</a> <span>vila mineira abandonada</span></dt><dd>Sem serviço aberto.</dd>
 		<dt><a href="a-carta.html#lugar=grizzlies">Grizzlies</a> <span>cabanas de caça</span></dt><dd>Sem serviço aberto.</dd>
@@ -66,7 +66,7 @@
 	<div class="coe-placecard"><div class="coe-placecard__kind">o coração do território</div><div class="coe-placecard__name">New Hanover</div><div class="coe-placecard__region">governo próprio</div></div>
 	<h3 id="terra-newhanover" class="gz-oculto">New Hanover</h3>
 	<p>Pasto, floresta e carvão. O trem atravessa de Valentine a Annesburg, e é por aqui que a maioria começa.</p>
-	<p class="gz-miudo">Da terra: gado das Heartlands, madeira de Cumberland e carvão de Roanoke.</p>
+	<p class="gz-miudo">Da terra: gado das Heartlands, madeira de Cumberland e carvão de Roanoke. <a href="clima.html#ver-newhanover">O ano desta terra</a>.</p>
 	<dl class="gz-povoados">
 		<dt><a href="a-carta.html#lugar=valentine">Valentine</a> <span>cidade</span></dt><dd>Armazém geral, saloon, banco, correio, estação, consultório e cama de hotel.</dd>
 		<dt><a href="a-carta.html#lugar=emerald">Emerald</a> <span>rancho com estação</span></dt><dd>Estação.</dd>
@@ -78,7 +78,7 @@
 	<div class="coe-placecard"><div class="coe-placecard__kind">o sul velho</div><div class="coe-placecard__name">Lemoyne</div><div class="coe-placecard__region">governo próprio</div></div>
 	<h3 id="terra-lemoyne" class="gz-oculto">Lemoyne</h3>
 	<p>Algodão, tabaco, pântano e o porto. A cidade grande paga mais e cobra mais.</p>
-	<p class="gz-miudo">Da terra: algodão, tabaco, peixe do bayou e tudo o que entra pelo porto de Saint Denis.</p>
+	<p class="gz-miudo">Da terra: algodão, tabaco, peixe do bayou e tudo o que entra pelo porto de Saint Denis. <a href="clima.html#ver-lemoyne">O ano desta terra</a>.</p>
 	<dl class="gz-povoados">
 		<dt><a href="a-carta.html#lugar=rhodes">Rhodes</a> <span>cidade</span></dt><dd>Armazém geral, saloon, banco, correio, estação, consultório e cama de hotel.</dd>
 		<dt><a href="a-carta.html#lugar=scarlett">Scarlett Meadows</a> <span>as grandes fazendas</span></dt><dd>Sem serviço aberto.</dd>
@@ -91,7 +91,7 @@
 	<div class="coe-placecard"><div class="coe-placecard__kind">a fronteira do sul</div><div class="coe-placecard__name">New Austin</div><div class="coe-placecard__region">terras do Governo do Território</div></div>
 	<h3 id="terra-newaustin" class="gz-oculto">New Austin</h3>
 	<p>Deserto, gado de corte e minério, na ponta mais distante do governo. A companhia férrea ainda não corre por lá.</p>
-	<p class="gz-miudo">Da terra: gado de corte, couro, cobre e prata de Gaptooth.</p>
+	<p class="gz-miudo">Da terra: gado de corte, couro, cobre e prata de Gaptooth. <a href="clima.html#ver-newaustin">O ano desta terra</a>.</p>
 	<dl class="gz-povoados">
 		<dt><a href="a-carta.html#lugar=armadillo">Armadillo</a> <span>cidade de passagem</span></dt><dd>Sem serviço aberto.</dd>
 		<dt><a href="a-carta.html#lugar=tumbleweed">Tumbleweed</a> <span>a última cidade</span></dt><dd>Sem serviço aberto.</dd>
@@ -161,6 +161,7 @@
 </section>
 </main>
 <footer class="gz-rodape">
+<nav class="gz-mapa-site" aria-label="Todas as folhas"><ul><li><b>A Terra</b><ul><li><a href="o-condado.html">O Condado</a></li><li><a href="a-carta.html">A Carta</a></li><li><a href="clima.html">Clima e estações</a></li><li><a href="povos-e-caravanas.html">Povos e Caravanas</a></li><li><a href="aguas-e-guarma.html">Águas e Guarma</a></li></ul></li><li><b>Vidas</b><ul><li><a href="vidas/index.html">Todas as vidas</a></li><li><a href="servico-publico.html">Serviço Público</a></li><li><a href="ficha.html">A Ficha</a></li><li><a href="caderno.html">Caderno de Bolso</a></li><li><a href="enterro-e-testamento.html">Enterro e testamento</a></li></ul></li><li><b>Ofícios</b><ul><li><a href="tudo-se-fabrica.html">Tudo se fabrica</a></li><li><a href="artesanatos.html">Artesanatos</a></li><li><a href="roupas.html">Roupas e modas</a></li><li><a href="cavalos.html">Cavalos e estábulos</a></li><li><a href="caca-e-acampamento.html">Caça e Acampamento</a></li></ul></li><li><b>Negócios</b><ul><li><a href="negocios.html">Pelo país</a></li><li><a href="precos.html">Preços da praça</a></li></ul></li><li><b>Entrar</b><ul><li><a href="como-entrar.html">Como entrar</a></li><li><a href="a-chegada.html">A Chegada</a></li></ul></li></ul></nav>
 <p><b>Gazeta do Novo Condado</b> · Est. 1899 · Lei · Terra · Ordem</p>
 <p>Nota do impressor: o Novo Condado é um servidor de interpretação de personagens (roleplay) de Red Dead Redemption 2, pelo RedM, sem vínculo com a Rockstar Games nem com a Take-Two.</p>
 </footer>
