@@ -1,0 +1,22 @@
+:root {
+	
+	--coe-bg-canvas: #e6d6b4; --coe-bg-parchment: #efe2c4; --coe-bg-ledger: #e2d2ac; --coe-paper-edge: #b89f6f; --coe-paper-telegram: #e9d48f;
+	--coe-ink-primary: #231a12; --coe-ink-secondary: #4a3828; --coe-ink-muted: #76634b; --coe-ink-blue: #27364f; --coe-ink-red: #8b1e16;
+	--coe-border-ink: #2a2017; --coe-border-soft: #b7a27a;
+	
+	--coe-leather: #3b2416; --coe-leather-dark: #24150c; --coe-leather-light: #5a3a22; --coe-stitch: #c9a877;
+	--coe-wood: #4b3222; --coe-wood-dark: #2c1c12;
+	--coe-accent-crimson: #8b1e16; --coe-accent-crimson-dark: #63130d; --coe-accent-brass: #a37a2c; --coe-accent-gold: #c99a3a;
+	--coe-hud-dark: #14100c; --coe-hud-border: #8c7656;
+	
+	--coe-hud-paper: #e4d4ad; --coe-hud-paper-dim: #b5a47e; --coe-hud-edge: #17110b; --coe-hud-shade: rgba(15,10,6,.55);
+	--coe-hud-ink-ok: #5b4227; --coe-hud-ink-warn: #120d08; --coe-hud-ink-crit: #8b1e16;
+	--coe-state-honor: #2e5932; --coe-state-bounty: #8b1e16; --coe-state-caution: #8f5c14;
+	
+	--coe-font-display: 'Coe Display', 'Rockwell', Georgia, serif;      
+	--coe-font-body: 'Coe Text', Georgia, serif;                       
+	--coe-font-caps: 'Coe Caps', 'Coe Text', Georgia, serif;           
+	--coe-font-hand: 'Coe Hand', 'Segoe Script', cursive;              
+	--coe-font-wire: 'Coe Wire', 'Courier New', monospace;             
+	--coe-font-ornate: var(--coe-font-display); --coe-font-mono: var(--coe-font-wire);
+}
