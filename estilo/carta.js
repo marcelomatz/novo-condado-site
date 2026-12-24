@@ -29,7 +29,8 @@
 		return s
 	}
 	const cabeca = (desenho, titulo, especie) => el('div', 'coe-bag__head', icone(desenho), el('div', '', el('span', 'coe-bag__title', titulo), el('span', 'coe-bag__kind', especie)))
-	const selo = (depois) => el('span', 'gz-selo gz-selo--' + (depois ? 'em_breve' : 'aberta'), depois ? 'Em breve' : 'Há serviço')
+	const SELOS = { aberta: 'Há serviço', em_teste: 'Em teste', em_breve: 'Em breve' }
+	const selo = (situacao) => el('span', 'gz-selo gz-selo--' + situacao, SELOS[situacao])
 	const bloco = (titulo, itens, vazio) => {
 		const b = el('section', 'gz-ficha-carta__bloco', el('h3', 'gz-titulinho', titulo))
 		b.append(itens.length ? el('ul', '', ...itens) : el('p', 'gz-miudo', vazio))
@@ -45,12 +46,13 @@
 	function fichaDoLugar(id) {
 		const l = D.lugares[id]
 		// aqui ainda não abriu: a vida inteira está por vir, ou só este endereço dela
-		const porVir = (v) => D.carreiras[v].situacao !== 'aberta' || D.carreiras[v].lugares.some((x) => x.lugar === id && x.depois)
-		const vidas = [...l.vidas].sort((a, b) => Number(porVir(a)) - Number(porVir(b))).map((v) => {
+		const situacao = (v) => (D.carreiras[v].lugares.some((x) => x.lugar === id && x.depois) ? 'em_breve' : D.carreiras[v].situacao)
+		const ordem = (v) => Object.keys(SELOS).indexOf(situacao(v))
+		const vidas = [...l.vidas].sort((a, b) => ordem(a) - ordem(b)).map((v) => {
 			const c = D.carreiras[v]
 			const aqui = c.lugares.find((x) => x.lugar === id)
 			const nota = [aqui && aqui.motivo, aqui && aqui.vocacao ? 'vocação da terra' : ''].filter(Boolean).join(' · ')
-			return el('li', 'gz-elo' + (v === vida ? ' gz-elo--vez' : ''), icone(c.icone), el('div', '', botao(c.nome, () => escolherVida(v)), ' ', selo(porVir(v)), el('span', '', nota)))
+			return el('li', 'gz-elo' + (v === vida ? ' gz-elo--vez' : ''), icone(c.icone), el('div', '', botao(c.nome, () => escolherVida(v)), ' ', selo(situacao(v)), el('span', '', nota)))
 		})
 		const servicos = l.servicos.map((s) => el('li', 'gz-elo', icone(s.icone), el('div', '', el('b', '', s.nome), el('span', '', s.detalhe))))
 		const partes = [
@@ -62,7 +64,7 @@
 		if (l.caca) {
 			const a = el('a', '', 'caça e acampamento')
 			a.href = 'caca-e-acampamento.html'
-			partes.push(el('p', 'gz-miudo', 'Terra de caça, em breve: ver ', a, '.'))
+			partes.push(el('p', 'gz-miudo', 'Terra de caça' + (l.caca === 'em_breve' ? ', em breve' : '') + ': ver ', a, '.'))
 		}
 		if (l.predios.length) partes.push(el('p', 'gz-miudo', 'De pé, ainda sem quem atenda: ' + l.predios.join(', ') + '.'))
 		partes.push(bloco('Vidas ligadas ao lugar', vidas, 'Nenhuma anunciada por ora.'))
@@ -79,9 +81,10 @@
 	function fichaDaVida(id) {
 		const c = D.carreiras[id]
 		const onde = c.lugares.map((x) => el('li', '', botao(D.lugares[x.lugar].nome, () => escolherLugar(x.lugar)), el('span', '', [x.motivo, x.vocacao ? 'vocação da terra' : ''].filter(Boolean).join(' · '))))
-		const elo = (x) => el('li', 'gz-elo' + (x.depois ? ' gz-elo--depois' : ''), icone(x.icone), el('div', '', el('b', '', x.nome), ' ', x.depois ? selo(true) : '', el('span', '', x.o_que)))
-		const partes = [cabeca(c.icone, c.nome, 'uma vida no Condado'), el('p', 'gz-ficha-carta__selo', selo(c.situacao !== 'aberta')), el('p', '', c.chamada)]
-		const depois = c.situacao !== 'aberta'
+		const elo = (x) => el('li', 'gz-elo' + (x.situacao === 'em_breve' ? ' gz-elo--depois' : ''), icone(x.icone), el('div', '', el('b', '', x.nome), ' ', x.situacao === 'aberta' ? '' : selo(x.situacao), el('span', '', x.o_que)))
+		const partes = [cabeca(c.icone, c.nome, 'uma vida no Condado'), el('p', 'gz-ficha-carta__selo', selo(c.situacao)), el('p', '', c.chamada)]
+		const depois = c.situacao === 'em_breve'
+		if (c.situacao === 'em_teste') partes.push(el('p', 'gz-miudo', 'Já está feito e em prova; pode mudar.'))
 		if (c.porora) partes.push(el('p', 'gz-miudo', 'Por ora: ' + c.porora))
 		const lugares = bloco(c.nosTrilhos ? 'Acontece nas quatro linhas e nas estações' : depois ? 'Onde há de acontecer' : 'Onde acontece', onde, 'Ainda sem lugar marcado.')
 		lugares.classList.add('gz-ficha-carta__onde')
