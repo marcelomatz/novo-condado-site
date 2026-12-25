@@ -82,9 +82,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .gz-leituras { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
 .gz-leituras .coe-readout { background: var(--coe-noise), var(--coe-hud-paper); }
 .gz-leituras--linha { flex-direction: row; flex-wrap: wrap; justify-content: center; margin: 14px 0; }
-.gz-capa__materia .gz-leituras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 500px; margin: 10px auto 0; }
-.gz-capa__materia .gz-leituras .coe-readout, .gz-capa__materia .gz-leituras .coe-readout__text { min-width: 0; }
-.gz-capa__materia .gz-leituras .coe-readout__text > small { white-space: normal; line-height: 1.15; }
+
+.gz-numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(152px, 1fr)); gap: 8px; }
+.gz-numeros .coe-readout { display: flex; min-width: 0; padding: 5px 9px 5px 8px; gap: 8px; text-decoration: none; }
+.gz-numeros .coe-readout > .coe-icon { flex: none; }
+.gz-numeros .coe-readout__text { min-width: 0; }
+.gz-numeros .coe-readout__text > small { white-space: normal; line-height: 1.1; letter-spacing: .05em; font-size: 14px; }
+.gz-numeros .coe-readout:hover { color: var(--gz-vermelho); }
+.gz-numeros .coe-readout:focus-visible { outline: 3px dashed var(--coe-ink-red); outline-offset: 2px; }
+.gz-numeros__grupo { margin: 10px 0 6px; font-family: var(--coe-font-caps); font-weight: 400; font-variant: small-caps; text-transform: lowercase; letter-spacing: .14em; font-size: 16px; color: var(--gz-vermelho); }
+.gz-numeros__nota { margin: 10px 0 0; font-size: 15px; }
+.gz-bolso { margin-top: 20px; }
+.gz-bolso .gz-numeros { grid-template-columns: repeat(auto-fit, minmax(126px, 1fr)); }
 
 .coe-readout { box-shadow: 0 0 0 1px var(--coe-hud-edge), inset 0 0 0 2px var(--coe-hud-paper), inset 0 0 0 3px currentColor, 2px 3px 0 1px var(--coe-hud-shade); }
 
